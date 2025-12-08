@@ -1,0 +1,148 @@
+---
+title: "HW_5.2"
+format: html
+---
+
+```{python}
+import pandas as pd
+import re
+
+KEY_NORMALIZATION = {
+    "Category": "Categories",
+    "Catagory": "Categories",
+    "Catagories": "Categories",
+    "Archive Warning": "Archive Warnings",
+    "Archive warning": "Archive Warnings",
+    "Archive Warnings": "Archive Warnings",
+    "Fandom": "Fandoms",
+    "Fandoms": "Fandoms",
+    "Relationship": "Relationships",
+    "Relationships": "Relationships",
+    "Character": "Characters",
+    "Characters": "Characters",
+    "Tag": "Tags",
+    "Tags": "Tags"
+}
+
+def ldfics(filepath="top250fics.txt"):
+    with open(filepath, "r", encoding="utf-8") as file:
+        data = file.read()
+    entries = [e.strip() for e in data.split("----") if e.strip()]
+    ficdicts = []
+    for entry in entries:
+        entry_dict = {}
+        for line in entry.splitlines():
+            if ":" in line:
+                key, value = line.split(":", 1)
+                key, value = key.strip(), value.strip()
+              
+                key = KEY_NORMALIZATION.get(key, key)
+                if "," in value:
+                    values = [v.strip() for v in value.split(",")]
+                else:
+                    values = value
+                if key in entry_dict:
+                    if isinstance(entry_dict[key], list):
+                        if isinstance(values, list):
+                            entry_dict[key].extend(values)
+                        else:
+                            entry_dict[key].append(values)
+                    else:
+                        entry_dict[key] = [entry_dict[key], values]
+                else:
+                    entry_dict[key] = values
+        ficdicts.append(entry_dict)
+    return ficdicts
+
+def cleanfile(title):
+    if isinstance(title, list):
+        title = " ".join(map(str, title))
+    safe = re.sub(r'[\\/*?:"<>|]', "", title)
+    safe = re.sub(r"\s+", "_", safe)
+    return safe
+
+def exptallfics(ficdicts, filename="Aycock_Erin_Component1.csv"):
+    csv_ready_list = [
+        {k: ", ".join(v) if isinstance(v, list) else v for k, v in fic.items()}
+        for fic in ficdicts
+    ]
+    df = pd.DataFrame(csv_ready_list)
+    df.to_csv(filename, index=False, encoding="utf-8-sig")
+    print(f"All fics saved successfully as '{filename}'.")
+
+def exptefic(ficdicts, folder="ficdict/"):
+    for fic in ficdicts:
+        title = fic.get("Title")
+        if not title:
+            continue
+        if isinstance(title, list):
+            title = " ".join(title)
+        clean_title = cleanfile(title)
+        filename = f"{folder}{clean_title}.csv" if folder else f"{clean_title}.csv"
+        csv_ready = {k: ", ".join(v) if isinstance(v, list) else v for k, v in fic.items()}
+        pd.DataFrame([csv_ready]).to_csv(filename, index=False, encoding="utf-8-sig")
+        print(f"Saved '{title}' as {filename}")
+    print("All indiv fic CSV files saved.")
+
+
+if __name__ == "__main__":
+    allfics = ldfics("top250fics.txt")
+
+    df = pd.DataFrame(allfics)
+    print("\nData preview:")
+    print(df.head())
+
+    exptallfics(allfics, filename="Aycock_Erin_Component1.csv")
+    exptefic(allfics, folder="ficdict/")
+
+```
+
+-   What your raw file is and where it came from (cite a URL if relevant).
+
+My raw file is a .txt file I created by copy and pasting the tag information from the summaries of the top most hit (visited) fan fictions on the site as of Nov. 1 2025 when I pulled the data.
+
+The URL is: <https://archiveofourown.org/works/search?commit=Search&page=1&work_search%5Bbookmarks_count%5D=&work_search%5Bcharacter_names%5D=&work_search%5Bcomments_count%5D=&work_search%5Bcomplete%5D=&work_search%5Bcreators%5D=&work_search%5Bcrossover%5D=&work_search%5Bfandom_names%5D=&work_search%5Bfreeform_names%5D=&work_search%5Bhits%5D=&work_search%5Bkudos_count%5D=&work_search%5Blanguage_id%5D=&work_search%5Bquery%5D=&work_search%5Brating_ids%5D=&work_search%5Brelationship_names%5D=&work_search%5Brevised_at%5D=&work_search%5Bsingle_chapter%5D=0&work_search%5Bsort_column%5D=hits&work_search%5Bsort_direction%5D=desc&work_search%5Btitle%5D=&work_search%5Bword_count%5D=> though this might not be 100% accurate to what I pulled because the data is constantly updating, though you can change the search parameters to only include certain dates on the preceding search page.
+
+-   What cleaning you did (briefly: lowercasing, trimming, regex, tokenizing, etc.).
+
+The format that I copy pasted the information into the .txt file is structured like this:
+
+`Title: All the Young Dudes`
+
+`Author: MsKingBean89`
+
+`Rating: Mature`
+
+`Archive Warnings: No Archive Warnings Apply, Major Character Death, Graphic Depictions Of Violence`
+
+`Category: M/M Fandom: Harry Potter - J. K. Rowling`
+
+`Relationships: Sirius Black/Remus Lupin, Sirius Black & Remus Lupin, James Potter/Lily Evans Potter`
+
+`Characters: Remus Lupin, Sirius Black, James Potter, Lily Evans Potter, Peter Pettigrew, Severus Snape, Minerva McGonagall, Bellatrix Black Lestrange, Narcissa Black Malfoy, Albus Dumbledore, Mulciber Sr. (Harry Potter), Horace Slughorn, Mary Macdonald, Marlene McKinnon, Poppy Pomfrey, Walburga Black, Regulus Black, Fenrir Greyback`
+
+`Additional Tags: Marauders' Era, Marauders, Marauders Friendship, wolfstar, Get Together, Slow Burn, so slow, it's slow, seriously, Complete, Canon Compliant, Angst, Fluff, Fluff and Angst, Requited Love, Canonical Character Death, First War with Voldemort, First Kiss, Period Typical Attitudes Language: English`
+
+I started by defining a way to normalize the initial labels so that any instances of plurals will filter together under their singular form later on.
+
+I then striped the data and defined each individual fic by delineating the split at the —- break i included between each fic's data in the .txt file.
+
+Next, I broke up the labels for the eventual columns by identifying them as keys and splitting them at the colons (:).
+
+I then had the values for each key split by the commas (,) between them.
+
+After, I appended all of these tags to the keys as they appeared.
+
+For the titles of the fics I specifically cleaned these of spaces and punctuation marks, as they tend to confuse the code later and take up extra storage. The spaces are set to become underscores \_ while the rest of punctuation (/\*?:"\<\>\|) gets simply removed.
+
+I also included a line about checking the saved names as being saved not as lists but strings. This is because I was running into issues with apostrophes and the like accidentally creating lists out of the title due to formatting.
+
+-   What the output CSV contains (columns, rough row count, plus at least one interesting observation).
+
+For the CSV/DataFrame I decided to include extra code to allow me to access each fic's data individually if I ever desired, but I also made sure to have a fully compiled version for my main usage.
+
+There are apx. 10 columns and 250 rows in the full dataframe/csv. Each column corresponds to the broad categories through which you can search for works on the website: title, author, rating tags, archive warning tags, category tags, relationship tags, character tags, and additional tags also called freeform tags. Each row corresponds to the individual fics that I pulled, which were the top 250 on the website based on visits up to that point in time.
+
+My interesting observation is that of the 250 fics, all but 27 of them were in English, with all remaining 27 being in Mandarin. Within this observation, I noticed while pulling the tag info into the .txt that the Mandarin fics tended to have drastically fewer tags, typically only one or maximum 2 per field while the English fics would have huge variation in the number of tags per field often having many in each.
+
+My plan is to later add onto this code so that I can check the presence of tags in these fics against a pre-determined list of the top 500 tags, of all types, using Boolean code, and then use that data to compare when/how tags appear in conjunction with each other based off my sample.

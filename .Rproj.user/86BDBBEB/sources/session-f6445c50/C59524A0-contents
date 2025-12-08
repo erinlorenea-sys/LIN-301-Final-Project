@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIN 301 Semester Project</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fafafa;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        section:nth-child(even) {
+            background: #f4f4f4;
+        }
+
+        h1, h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-top: 2rem;
+        }
+
+        p, li {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+       /* Image Grid - vertical stacking */
+.image-container {
+    display: flex;       /* use flexbox */
+    flex-direction: column; /* stack images vertically */
+    gap: 2rem;           /* space between images */
+    margin-top: 2rem;
+}
+
+.image-box {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.image-box:hover {
+    transform: translateY(-5px);
+}
+
+.image-box img {
+    max-width: 100%;  /* allow image to shrink if needed */
+    height: auto;     /* keep original aspect ratio */
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+
+        /* Paragraph styling fixes */
+        p1 {
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+        }
+
+        /* Footer optional style */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dataset">Dataset</a></li>
+            <li><a href="#methods">Methods</a></li>
+            <li><a href="#results">Results</a></li>
+        </ul>
+    </nav>
+    
+    <section id="home">
+        <h1>Semantic Analysis of A03 Tag Usage</h1>
+        <p>
+            My analysis this semester is centered around the website archiveofourown.org, better known as Ao3. Ao3 is "A fan-created, fan-run, nonprofit, noncommercial archive for transformative fanworks, like fanfiction, fanart, fan videos, and podfic" it is home to more than 76,320 fandoms; 9,662,000 users and; 16,390,000 works. One of the major reasons why Ao3 is a leader in the transformative works space is due to its robust tag system that it uses to sort works as they are published, and thus allow users to search for, or exclude, specific themes or topics of their choice. 
+        </p>
+        <p>
+            The tagging system on Ao3 is quite complex, with there being different levels of accepted usage/creation on the website and different context categories for the each tag, to allow for the most usability by all. The system used to regualte the level distinctions between tags, called wrangling, creates a distinction between Canonical vs. Non-canonical tags - meaning those that are used enough on the website to have gained their own meta-data and variants to require being standardized, and those that have such small usage that they are left on their own - and Synonymous vs. Non-synonymous - which allows for tags deemed to be of the same meaning or intended usage to be grouped together under a single Canonical tag, to allow the website to best sort the data. Meanwhile, each tag is simultaniously listed as falling onto one of seven categories, called types, depending on the context of their usage: rating, category, archivewarning, fandom, character, relationship, and freeform.
+        </p>
+        <h2>Project Overview</h2>
+        <p>
+            My project is a beginning analysis of the underlying semantic realtionships between the usage of individual tags on the site. Using the top 100 most used tags on the site, and the top 250 most viewed works on the site, I cross compared the usage of all forms of each tag and its presence against the occurance of the other tags in my data. My goal was to better understand the usage relationships between tags as a whole, to better understand what topics or themes are interrealted in the minds of the website's users. 
+        </p>
+    </section>
+
+    <section id="dataset">
+        <h1>Initial Corpuses</h1>
+          <p> My project relied on two corpuses of data. The first was a compilation of the top 250 most viewed works on the site, which was made by individualy copying the tag information for each work from its summary/listing-information on the site. The works corpus contained information about the title, author, language, and the tags used under each of their types. The second corpus was made my individually copying the hierarchical data of each tag from its listing on the site. It contained information about the canonical form of each tag, and any parent, synonymous, meta, or sub tags listed as part of the tags data.   </p>
+        
+        <h2>Reasoning</h2>
+          <p> I chose to use these datasets as I thought they would be the most representable of the ways in which people are using the tagging system, both in posting and searching for works, while still having enough presence to be analyzable. When I initially set out working on this project, I intended to analyze the top 500 works and top 500 tags however, as I began my project I ran into 2 problems. First, because of the rise of illegal data scarping for the purposes of LLM training, it would not be possible to generate a code to go in and analyse the individual html codes of the sites for the works and tags, as there they have set-up decently robust sytes to stop this practice on the site, and that I would not, and did not want to, be able to combat these measures. Second, because I would not be able to easily scrape the data directly from the site, I would need to create my own .txt files of the data that I could then clean and analyse; this meant that I would have to individually copy, paste, and format, all of the data into the .txt file on my computer which would take lot of time and computer power, because of this I lowerd the amount of data I used for my analysis so that I coulr reasonably complete the project with my time and computer constraints. </p>
+        <h2>Dataset Characteristics</h2>
+          <p> Ao3 is primarily run and used by English speakers, although it is set up to support practically any langauge both in tagging and general content writting. However, because of the dominance of English users, the fact that most people on the site can also use English as a second language, and that there needed to be a single wrangling system for tags to be systematize under, the canonical forms of tags are always listed in English, with only non-English media titles and names being present in canonoical tag data. This means that I primarily analyzed English language tags and works, although it was not exclusive; in the tags, synonymous tags in a non-english language were included in the individual tag's data, but there weren't any fully non-english tags in the top 100, however there were a handful of Mandarin works in the top 250, althoug the majority were still English. </p>
+        <h2>Cleaning</h2>
+          <p> Becasue I used two seperate corpuses, I had to run two differnt rounds of cleaning, one to clean and organize the works' data and one for the tags' data. To help with my cleaning process, I pre-organized my data when I copied it over to the .txt files so that I could make it easier for the code to parse the text how I wanted it to be done. For the works dataset, I pre-assigned each works information in a format similar to a dataframe with the pre-assigned columns being: title, author, rating, archive warning, category, fandom, relationships, characters, additional tags, and language; these being the same way that this information is listed and stored in each work's summary information. I did a similar thing for my tag data cleaning, but instead listing the parent tags, synonymous tags, meta tags, and sub tags of each tag. </p>
+       
+    </section>
+
+    <section id="methods">
+        <h1>Methods</h1>
+        <p>
+            Broadly speaking when creating and using the code for this project I had four main sections of code, though each section had its own subsections as well. 
+            The first section cleaned the works data and compiled it into a pd and .csv file that I could use later in the project. 
+            The second section, cleaned and organized the tags into a pd and .csv which could be used later in the project. 
+            After cleaning and organizing the datasets, the third section of code ran a series of functions to compile the two datasets into one dataset for me to do my actual analysis over. 
+                This new data set was compiled by first, loading both of the cleaned .csv datasets and standardizing the labeling within second, parsing and normalizing the tag information within the works to versions matching the data from my tags dataset when relevant and finaly, checking a true/false presence of each of the top 100 tags I analysed for each of the 250 works I analysed. 
+                This gave me an output pd and .csv that I could then use to analyse the general presence of top tags in top works aginst each other despite the variation in exact form of different tags in each work's summary information.
+            My final section of code analysed the data within the compiled works and tags dataset to look for realtionships between the presence of tags within works, and created visualizations and a summary explaining what the analses found.
+        </p>
+        <h2>Analyses</h2>
+        <p> Because of the nature of my study, there was no pre-created packages that I culd use to analyse my data as the tagging system of Ao3 is unique to its site, and can't be accuratley understood by existing programs, so I had to use lots of functions and pre-organization of my data to so the type of analyses I wanted.
+        </p>
+        <p> I ran four main analyses of my data: 
+        first, a general overview of to tag frequnecies with top works on the site 
+        second, an analysis that compared the specific tags within the ratings, categories, warnings, and fandoms types against the presence of all other tags 
+        third, an analysis of the remaing tags against each other 
+        and finally, the general co-occurance of any tag against any other tag.  </p>
+        <p>The first analysis gives me a view of the top tags used within the top fics, which I can compare against the general ranking of tags on the site, to see if there is any major differences between the two. 
+        The second analysis looks at the tag types that Ao3 requires at least one tag for in the summary section, and finds the tags most associated with them outside of the required tag types. This gives us a good view into the usage of tags to denote specifics of a broader categorization, and allows us to better understand certain implied connotations of content themes/topics for the braoder tag types.
+        The third analysis looks at the remainig tags and their co-occurances with each other. It gives us an idea about the types of specific content that are often found in wroks together on the site.
+        The final analysis is a broader version of the second and third that simply finds the strongest co-occurances between any two tags in the dataset. This gives us a strong sense of which tags, and thus their associated meanings, might be highly linked in the transformative works space, and thus give a deeeper understanding of the types of content generated and consumed within the space. </p>
+        <h2>LLM Usage</h2>
+        <p> For this project I highly ued both Claude and Chat-GPT4 to generate the code for the entire project. I would go step-by-step with whichever system I was using and ask it to do one or two tasks at a time to build the code that I wanted and I would check if it gave me my desired outcome after each code generation.
+   For instance I would start by giving it an exceprt of the .txt files I wanted cleaned and then tell it how I wanted it to clean and orgainze the data within a pd. I would then walk it through the process of understanding how and when to normalize tags, and how to run the code to make sure the true/false presence was working. 
+   Mostly this means that I cognitvely thought out what I wanted to analyse, what types of analysis and thus data I would need, how best to generate and orgainze the data to be analysed, what oredr to do analyses and compilation steps in, etc. but that I used the LLMs to generate the exact syntax that would work to get the code to correctly run.
+        </p>
+    </section>
+
+    <section id="results">
+        <h1>Results & Interpretations</h1>
+        <p>
+            Within my analysis, I analysed 250 works and 100 unique tags on Ao3 with the aim of finding semantic connections between tags on the site, though only 6 of the 100 tags were fully present in the complied true/false dataset. 
+        </p>
+        <h2>Key Findings</h2>
+        <p>ANALYSIS 1 SUMMARY: OVERALL TAG FREQUENCY </p>
+        <p1>The most common tag was Slow Burn, it was present in 79  of the works (31.6%).</p1> 
+        <p1>The top 10 tags account for 41.5% of all the tags used in the works analysed.</p1> 
+        <p1>The top 10 tags were: 1. Slow Burn (79 works, 31.6%); 2. Harry Potter (78 works, 31.2%); 3. Angst (67 works, 26.8%); 4. Alternate Universe (65 works, 26%); 5. Fluff and Angst (59 works, 23.6%); 6. Oral Sex (50 works, 20%); 7. Angst with a Happy Ending (49 works, 19.6%); 8. Smut (49 works, 19.6%); 9. Love (48 works, 19.2%); and 10. Alternate Universe - Canon Divergence (47 works, 18.8%) </p1> 
+       <p>ANALYSIS 2 SUMMARY: PRIMARY TAG CO-OCCURRENCES </p>
+        <p1>There were 5 unique rating values for the works analysed, 6 for Archive warnings, 6 for Categories, and 135 for Fandoms. 
+        The most common rating was Explicit (100, 40%) , and its strongest co-occurance was Oral Sex (46).
+        The most common warning was No Archive Warnings Apply (91, 36.4%) , and its strongest co-occurance was Slow Burn (34).
+        The most common category was M/M (124, 49.6%) , and its strongest co-occurance was Slow Burn (51).
+        the most common fandom was Harry Potter - J. K. Rowling (97, 38.8%) , and its strongest co-occurance was Harry Potter (78).</p1>
+         <p>ANALYSIS 3/4 SUMMARY: GENERAL TAG CO-OCCURRENCES </p>
+        <p1>The 12 strongest tag connections were: 
+        1. Oral Sex ↔ Blow Jobs (44); 
+        2. Fluff and Angst ↔ Angst with a Happy Ending (43); 
+        3. Fluff and Angst ↔ Light Angst (42); 
+        4. Angst with a Happy Ending ↔ Light Angst (42); 
+        5. Oral Sex ↔ Anal Sex n(37); 
+        6. Slow Burn ↔ Angst (36); 
+        7. Alternate Universe ↔ Alternate Universe - Canon Divergence (34);
+        8. Angst ↔ Love (33);
+        9. Fluff and Angst ↔ Fluff and Smut (33);
+        10. Slow Burn ↔ Fluff and Angst (32);
+        11. Angst ↔ Fluff (32);
+        12. Blow Jobs ↔ Anal Sex (32). </p1>
+        <p1>The most connected (hub) tags were: 
+        1. Slow Burn (21); 2. Angst (16); 3. Pining (10); 4. Fluff and Angst (8); 5. Angst with a Happy Ending (7).</p1>
+        <div class="image-container">
+            <div class="image-box">
+                <div class="image-placeholder"> <img src="bar_top_tags.png" alt="Top Tags"> </div>
+                
+            </div>
+            <div class="image-box">
+                <div class="image-placeholder"><img src="network_separated_Rating.png" alt="Ratings"> </div>
+              
+            </div>
+            <div class="image-box">
+                <div class="image-placeholder"><img src="network_separated_Archive_Warnings.png" alt="Warnings"> </div>
+            </div>
+            <div class="image-box">
+                <div class="image-placeholder"><img src="network_separated_Categories.png" alt="Categories"> </div>
+            </div>
+            <div class="image-box">
+                <div class="image-placeholder"><img src="network_separated_Fandoms.png" alt="Fandoms"> </div>
+            </div>
+            <div class="image-box">
+                <div class="image-placeholder"><img src="heatmap_cooccurrence_complete.png" alt="Heatmap"> </div>
+            </div>
+            <div class="image-box">
+                <div class="image-placeholder"><img src="Arcplot_tags_optimized.png" alt="Arcplot"> </div>
+            </div>
+        </div>
+
+        <h2>Interpretation</h2>
+        <p>
+           Based off my analyses, a few things jumped out to me. </p>
+           
+          <p> For analyis two I saw three major points.
+           First, that if a work is tagged explicit it most commmonly co-occurs with sexual content freeform tags, while the other ratings are similar in the co-occuring tags in their overlap, and non-sexual nature.
+       Second, within the pre-created warnings within Ao3's tagging system, Major Character Death and Graphic Depictions of Violence have stronger co-oocurances with angst related tags, while Underage Sex and Rape/Non-Consensual have strong co-occurances with sexual content tags, which makes sence when thinking about the topics those warnings imply and and thus the emotions/events that are most likely to occur within.
+       Third, the only category that didn't have a strong association with saxual tags was Gen, while all others had some level of presence, with Multi, and Other having only sexual tag relationships.
+     </p>
+        
+        <p> For the third analysis, I saw two big points. First, that content tags tended to group together, and second that angst related tags tended to group together, even outside of the warning type tags. Specifically, I noticed that within the tag wrangling system, that Oral Sex and Blowjobs are both considered canonical tags that aren't related in the heirarchy, and yet seem to be tagged together in such a way as to imply that they are related, specifically, with Blowjobs as probably the most common hyponym of Oral Sex.
+        Meanwhile, While Angst and its various forms are all conmmon, they seem to co-occur with ideas of eventual happy endings and positive feelings to counterbalance the negitivity they imply.</p>
+    <p>Finally, with the fourth analysis, my biggest conclusion is that the broader emotional label types of freefrom tags (Angst, Slow Burn, Pining, Fluff, etc.) are the tags that have the most broad usage across works as they set the mood, but don't neccessarily imply any specific content/tropes as they can be used in the widest of settings and match well with practically any tag if so desired. </p>
+   
+   <h2>Limitations and Looking Forward</h2>
+   <p>There are many limitations with this study, namely in the sample size and choices that were made when structuring the project. I think that to truely get a comprhensive understanding of what I am wanting to study, that I would need to include much more data both of tags and works. I think that by expanding the dataset we would see the truth behind patterns better and that more conclusive conclusions could be made. I also think that in the future a better method should be devloped for studying the hierarchical structure of tags specifically, although that is outside of the exact scope of this project. </p>
+  
+    </section>
+</body>
+</html>

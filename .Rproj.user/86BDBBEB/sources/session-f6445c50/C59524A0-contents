@@ -263,7 +263,7 @@
                 <div class="image-placeholder"><img src="heatmap_cooccurrence_complete.png" alt="Heatmap"> </div>
             </div>
             <div class="image-box">
-                <div class="image-placeholder"><img src="Arcplot_tags_optimized.png" alt="Arcplot"> </div>
+                <div class="image-placeholder"><img src="arcplot_tags_optimized.png" alt="Arcplot"> </div>
             </div>
         </div>
 

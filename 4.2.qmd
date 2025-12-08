@@ -14,8 +14,6 @@ import numpy as np
 import sys
 from datetime import datetime
 
-#WORKS CLEANING
-
 KEY_NORMALIZATION = {
     "Category": "Categories",
     "Catagory": "Categories",
@@ -33,11 +31,11 @@ KEY_NORMALIZATION = {
     "Tags": "Tags"
 }
 
-def ldfics(filepath="top250works.txt"):
+def ldfics(filepath="top250fics.txt"):
     with open(filepath, "r", encoding="utf-8") as file:
         data = file.read()
     entries = [e.strip() for e in data.split("----") if e.strip()]
-    workdicts = []
+    ficdicts = []
     for entry in entries:
         entry_dict = {}
         for line in entry.splitlines():
@@ -60,8 +58,8 @@ def ldfics(filepath="top250works.txt"):
                         entry_dict[key] = [entry_dict[key], values]
                 else:
                     entry_dict[key] = values
-        workdicts.append(entry_dict)
-    return workdicts
+        ficdicts.append(entry_dict)
+    return ficdicts
 
 def cleanfile(title):
     if isinstance(title, list):
@@ -70,18 +68,18 @@ def cleanfile(title):
     safe = re.sub(r"\s+", "_", safe)
     return safe
 
-def exptallworks(workdicts, filename="Aycock_Erin_Component1_2.csv"):
+def exptallfics(ficdicts, filename="Aycock_Erin_Component1.csv"):
     csv_ready_list = [
         {k: ", ".join(v) if isinstance(v, list) else v for k, v in fic.items()}
         for fic in ficdicts
     ]
     df = pd.DataFrame(csv_ready_list)
     df.to_csv(filename, index=False, encoding="utf-8-sig")
-    print(f"All works saved successfully as '{filename}'.")
+    print(f"All fics saved successfully as '{filename}'.")
 
-def expteworks(workdicts, folder="workdict/"):
-    for work in workdicts:
-        title = work.get("Title")
+def exptefic(ficdicts, folder="ficdict/"):
+    for fic in ficdicts:
+        title = fic.get("Title")
         if not title:
             continue
         if isinstance(title, list):
@@ -91,23 +89,26 @@ def expteworks(workdicts, folder="workdict/"):
         csv_ready = {k: ", ".join(v) if isinstance(v, list) else v for k, v in fic.items()}
         pd.DataFrame([csv_ready]).to_csv(filename, index=False, encoding="utf-8-sig")
         print(f"Saved '{title}' as {filename}")
-    print("All indiv work CSV files saved.")
+    print("All indiv fic CSV files saved.")
 
 
 if __name__ == "__main__":
-    allfics = ldfics("top250works.txt")
+    allfics = ldfics("top250fics.txt")
 
-    df = pd.DataFrame(allworks)
+    df = pd.DataFrame(allfics)
     print("\nData preview:")
     print(df.head())
 
-    exptallfics(allworks, filename="Aycock_Erin_Component1_2.csv")
-    exptefic(allworks, folder="ficdict2/")
-
+    exptallfics(allfics, filename="Aycock_Erin_Component1.csv")
+    exptefic(allfics, folder="ficdict/")
+    
+import re
+import pandas as pd
+import os
 
 INPUT_FILE = "my_tags.txt"
-OUTPUT_MASTER_CSV = "all_tags_2.csv"
-OUTPUT_FOLDER = "individual_tags_2"
+OUTPUT_MASTER_CSV = "all_tags.csv"
+OUTPUT_FOLDER = "individual_tags"
 
 # BASICS
 
@@ -274,14 +275,11 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
 # 1 LOAD INPUT FILES
 
 
-df_fics = pd.read_csv("Aycock_Erin_Component1_2.csv")
-df_tags = pd.read_csv("all_tags_2.csv") 
+df_fics = pd.read_csv("Aycock_Erin_Component1.csv")
+df_tags = pd.read_csv("all_tags.csv") 
 
 # Standardize category names
 COLUMN_MAP = {
@@ -385,12 +383,10 @@ df_out = pd.DataFrame(rows)
 
 # 5 CSV
 
-df_out.to_csv("Aycock_Erin_Component3_2.csv", index=False)
+df_out.to_csv("Aycock_Erin_Component3.csv", index=False)
 
 print("Tag-presence matrix created.")
-print("Saved as: Aycock_Erin_Component3_2.csv")
-
-#SET UP
+print("Saved as: Aycock_Erin_Component3.csv")
 
 class OutputLogger:
     def __init__(self, filename):
@@ -409,16 +405,18 @@ class OutputLogger:
         self.log.close()
 
 # output file 
-output_filename = f"tag_analysis_output_2.txt"
+timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+output_filename = f"tag_analysis_output_{timestamp}.txt"
 logger = OutputLogger(output_filename)
 sys.stdout = logger
 
 print("="*60)
 print("FANFICTION TAG ANALYSIS")
+print(f"Analysis started: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
 print("="*60)
 
 #LOAD TAG MATRIX
-df = pd.read_csv("Aycock_Erin_Component3_2.csv")
+df = pd.read_csv("Aycock_Erin_Component3.csv")
 tag_cols = [c for c in df.columns if c.startswith("tag_")]
 
 
@@ -492,11 +490,11 @@ plt.savefig("bar_top_tags.png", dpi=300, bbox_inches='tight')
 plt.show()
 
 
-# -----------------------------------------------------
-# 3. ANALYSIS 2: Co-occurrence for primary tags
-# -----------------------------------------------------
+#ANALYSIS 2: Co-occurrence for ratings, warnings, categories
+
 primary_columns = ["Rating", "Archive Warnings", "Categories", "Fandoms"]
 
+# colors
 type_colors = {
     "Rating": "#1f77b4",
     "Archive Warnings": "#d62728",
@@ -504,6 +502,7 @@ type_colors = {
     "Fandoms": "#ff7f0e"
 }
 
+# filtering parameters
 MIN_EDGE_WEIGHT = 3
 
 print("\n" + "="*60)
@@ -511,15 +510,18 @@ print("ANALYSIS 2: PRIMARY TAG CO-OCCURRENCES")
 print("="*60)
 
 analysis2_results = {}
-primary_tag_counts = {}
 
+# parse multiple values 
 def parse_field_values(field_value):
     if pd.isna(field_value):
         return []
+    import re
     values = re.split(r'[;,|\n]', str(field_value))
     return [v.strip() for v in values if v.strip()]
 
-# Count occurrences for each primary tag
+
+# separate by tag type
+
 for primary_col in primary_columns:
     if primary_col not in df.columns:
         continue
@@ -528,50 +530,39 @@ for primary_col in primary_columns:
     print("-" * 40)
     
     analysis2_results[primary_col] = {}
-    primary_tag_counts[primary_col] = {}
     
+    # all unique values (multiple values)
     all_values = set()
     for val in df[primary_col].dropna():
         all_values.update(parse_field_values(val))
     
     primary_tags = sorted(all_values)
     
-    # Count occurrences of each tag
-    for tag in primary_tags:
-        count = df[df[primary_col].apply(
-            lambda x: tag in parse_field_values(x) if pd.notna(x) else False
-        )].shape[0]
-        primary_tag_counts[primary_col][tag] = count
-    
-    print(f"\nOccurrence counts for {primary_col}:")
-    for tag, count in sorted(primary_tag_counts[primary_col].items(), key=lambda x: x[1], reverse=True):
-        pct = (count / len(df)) * 100
-        print(f"  {tag}: {count} fics ({pct:.1f}%)")
-    
+    # process primary tags individually
     for tag in primary_tags:
         rows_with_tag = df[df[primary_col].apply(
             lambda x: tag in parse_field_values(x) if pd.notna(x) else False
         )]
-        
         if rows_with_tag.empty:
             continue
-        
         co_counts = rows_with_tag[tag_cols].sum()
         co_counts = co_counts[co_counts > 0]
-        
         if co_counts.empty:
             continue
-        
+          
+        # tie-breaking rules 
         top_co_counts = get_top_tags_with_tie_rules(co_counts, base_n=10)
         
+        # Print summary
         print(f"\nTop {len(top_co_counts)} co-occurring tags with '{tag}':")
         for co_tag, count in top_co_counts.items():
             co_tag_clean = co_tag.replace("tag_", "")
             print(f"  {co_tag_clean}: {int(count)}")
         
+        # store summary
         analysis2_results[primary_col][tag] = top_co_counts
     
-    # Network visualization
+    # build network visualization
     G = nx.Graph()
     
     for tag in primary_tags:
@@ -600,13 +591,16 @@ for primary_col in primary_columns:
                 else:
                     G.add_edge(tag, co_tag_display, weight=weight)
     
+    # remove isolates
     isolated = list(nx.isolates(G))
     G.remove_nodes_from(isolated)
     
     if len(G.nodes()) == 0:
         continue
     
-    plt.figure(figsize=(16, 120))
+    # generate network
+    plt.figure(figsize=(16, 12))
+    
     try:
         pos = nx.kamada_kawai_layout(G)
     except:
@@ -628,9 +622,9 @@ for primary_col in primary_columns:
     plt.savefig(f"network_separated_{primary_col.replace(' ', '_')}.png", dpi=300, bbox_inches='tight')
     plt.show()
 
-# -----------------------------------------------------
-# 4. ANALYSIS 3: Remaining tag co-occurrences
-# -----------------------------------------------------
+
+# ANALYSIS 3: Co-occurrence for remaining tags
+
 print("\n" + "="*60)
 print("ANALYSIS 3: REMAINING TAG CO-OCCURRENCES")
 print("="*60)
@@ -666,60 +660,7 @@ for tag in tags_present:
     
     analysis3_results[tag] = top_co
 
-# -----------------------------------------------------
-# 5. ANALYSIS 4: Heatmap
-# -----------------------------------------------------
-print("\n" + "="*60)
-print("ANALYSIS 4: HEATMAP CO-OCCURRENCE MATRIX")
-print("="*60)
-
-all_present_tags = tags_present
-cooccurrence_matrix = pd.DataFrame(0, index=all_present_tags, columns=all_present_tags)
-
-print(f"Building co-occurrence matrix for {len(all_present_tags)} tags...")
-
-for i, tag1 in enumerate(all_present_tags):
-    if i % 50 == 0:
-        print(f"  Processing tag {i+1}/{len(all_present_tags)}...")
-    for j, tag2 in enumerate(all_present_tags):
-        if i <= j:
-            if tag1 in df.columns and tag2 in df.columns:
-                cooccurrence = ((df[tag1] == True) & (df[tag2] == True)).sum()
-                cooccurrence_matrix.loc[tag1, tag2] = cooccurrence
-                cooccurrence_matrix.loc[tag2, tag1] = cooccurrence
-
-clean_names = [tag.replace("tag_", "") for tag in all_present_tags]
-cooccurrence_matrix.index = clean_names
-cooccurrence_matrix.columns = clean_names
-
-n_tags = len(all_present_tags)
-fig_size = max(20, n_tags * 0.3)
-
-plt.figure(figsize=(fig_size, fig_size))
-sns.heatmap(cooccurrence_matrix, annot=False, cmap='YlOrRd', 
-            cbar_kws={'label': 'Co-occurrence Count'}, square=True, linewidths=0)
-plt.title(f"Complete Tag Co-occurrence Heatmap ({n_tags} Tags)", fontsize=16, fontweight='bold')
-plt.xlabel("Tags", fontsize=12)
-plt.ylabel("Tags", fontsize=12)
-plt.xticks(rotation=90, ha='right', fontsize=6)
-plt.yticks(fontsize=6)
-plt.tight_layout()
-plt.savefig("heatmap_cooccurrence_complete.png", dpi=300, bbox_inches='tight')
-plt.show()
-
-print("Heatmap complete!")
-
-heatmap_data = cooccurrence_matrix.values
-triu_indices = np.triu_indices_from(heatmap_data, k=1)
-pair_strengths = []
-for i, j in zip(triu_indices[0], triu_indices[1]):
-    if heatmap_data[i, j] > 0:
-        pair_strengths.append((clean_names[i], clean_names[j], heatmap_data[i, j]))
-pair_strengths_sorted = sorted(pair_strengths, key=lambda x: x[2], reverse=True)
-
-# -----------------------------------------------------
-# 6. Arc Plot
-# -----------------------------------------------------
+# arc plot
 print(f"\nGenerating arc plot for top {MAX_TAGS_ARC_PLOT} most frequent tags...")
 
 edges = []
@@ -750,6 +691,13 @@ for tag in frequent_tags_for_arc:
 
 edges_sorted = sorted(edges, key=lambda x: x[2], reverse=True)
 
+#ANALYSIS 4 - General Co-occurance
+
+print("\n" + "="*60)
+print("ANALYSIS 4: GENERAL CO-OCCURANCE")
+print("="*60)
+
+# generate arc plot
 n_nodes = len(frequent_tags_for_arc)
 fig, ax = plt.subplots(figsize=(20, 20))
 
@@ -801,6 +749,61 @@ plt.show()
 print("\nTop 20 tag pairs with highest co-occurrence:")
 for i, (tag1, tag2, weight) in enumerate(edges_sorted[:20], 1):
     print(f"  {i}. {tag1} ↔ {tag2}: {int(weight)} fics")
+
+
+# Heatmap visualization - ALL TAGS PRESENT 
+
+print("\n" + "="*60)
+print("HEATMAP: CO-OCCURRENCE MATRIX")
+print("="*60)
+
+all_present_tags = tags_present
+cooccurrence_matrix = pd.DataFrame(0, index=all_present_tags, columns=all_present_tags)
+
+print(f"Building co-occurrence matrix for {len(all_present_tags)} tags...")
+
+for i, tag1 in enumerate(all_present_tags):
+    if i % 50 == 0:
+        print(f"  Processing tag {i+1}/{len(all_present_tags)}...")
+    for j, tag2 in enumerate(all_present_tags):
+        if i <= j:
+            if tag1 in df.columns and tag2 in df.columns:
+                cooccurrence = ((df[tag1] == True) & (df[tag2] == True)).sum()
+                cooccurrence_matrix.loc[tag1, tag2] = cooccurrence
+                cooccurrence_matrix.loc[tag2, tag1] = cooccurrence
+
+# clean tag names
+clean_names = [tag.replace("tag_", "") for tag in all_present_tags]
+cooccurrence_matrix.index = clean_names
+cooccurrence_matrix.columns = clean_names
+
+# sizing parameters
+n_tags = len(all_present_tags)
+fig_size = max(20, n_tags * 0.3)
+
+plt.figure(figsize=(fig_size, fig_size))
+sns.heatmap(cooccurrence_matrix, annot=False, cmap='YlOrRd', 
+            cbar_kws={'label': 'Co-occurrence Count'}, square=True, linewidths=0)
+plt.title(f"Complete Tag Co-occurrence Heatmap ({n_tags} Tags)", fontsize=16, fontweight='bold')
+plt.xlabel("Tags", fontsize=12)
+plt.ylabel("Tags", fontsize=12)
+plt.xticks(rotation=90, ha='right', fontsize=6)
+plt.yticks(fontsize=6)
+plt.tight_layout()
+plt.savefig("heatmap_cooccurrence_complete.png", dpi=300, bbox_inches='tight')
+plt.show()
+
+print("Heatmap complete!")
+
+# best pairs storage
+heatmap_data = cooccurrence_matrix.values
+triu_indices = np.triu_indices_from(heatmap_data, k=1)
+pair_strengths = []
+for i, j in zip(triu_indices[0], triu_indices[1]):
+    if heatmap_data[i, j] > 0:
+        pair_strengths.append((clean_names[i], clean_names[j], heatmap_data[i, j]))
+pair_strengths_sorted = sorted(pair_strengths, key=lambda x: x[2], reverse=True)
+
 
 # -----------------------------------------------------
 # 7. COMPREHENSIVE SUMMARY

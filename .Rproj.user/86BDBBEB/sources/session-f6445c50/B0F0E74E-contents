@@ -1,0 +1,138 @@
+---
+title: "project3.2"
+format: html
+---
+
+```{python}
+import pandas as pd
+import re
+
+# -----------------------------------------------------
+# 1. LOAD INPUT FILES
+# -----------------------------------------------------
+
+df_fics = pd.read_csv("Aycock_Erin_Component1.csv")
+df_tags = pd.read_csv("all_tags.csv")  # updated filename
+
+# Standardize category names
+COLUMN_MAP = {
+    "Rating": "Rating",
+    "Archive Warning": "Archive Warnings",
+    "Archive Warnings": "Archive Warnings",
+    "Categories": "Categories",
+    "Category": "Categories",
+    "Fandom": "Fandoms",
+    "Fandoms": "Fandoms",
+    "Relationship": "Relationships",
+    "Relationships": "Relationships",
+    "Character": "Characters",
+    "Characters": "Characters",
+    "Additional Tags": "Additional Tags"
+}
+
+df_tags["normalized_category"] = df_tags["category"].map(COLUMN_MAP)
+
+# -----------------------------------------------------
+# 2. BUILD A LOOKUP OF TAG → ALL MATCHABLE STRINGS
+# -----------------------------------------------------
+
+def parse_list_field(x):
+    """Convert stored fields like '["x","y"]' or 'x;y' into a Python list"""
+    if pd.isna(x):
+        return []
+    if isinstance(x, list):
+        return x
+    x = re.sub(r"[\[\]\(\)]", "", str(x))
+    parts = re.split(r"[;,|\n]", x)
+    return [p.strip() for p in parts if p.strip()]
+
+def normalize_tag(s):
+    """Normalize strings for robust matching"""
+    return re.sub(r"[\s\-_]+", " ", s.strip().lower())
+
+tag_lookup = {}  # tag_name → {category, match_strings}
+
+for _, row in df_tags.iterrows():
+    tag = row["tag_name"]
+    cat = row["normalized_category"]
+
+    if pd.isna(cat) or pd.isna(tag):
+        continue
+
+    synonyms = parse_list_field(row.get("synonyms"))
+    metatags = parse_list_field(row.get("metatags"))
+    subtags = parse_list_field(row.get("subtags"))
+    parents = parse_list_field(row.get("parent_tags"))
+    merged_into = row.get("canonical_merged_into")
+
+    match_strings = set()
+    match_strings.add(tag)
+
+    for lst in [synonyms, metatags, subtags, parents]:
+        match_strings.update(lst)
+
+    if isinstance(merged_into, str):
+        match_strings.add(merged_into)
+
+    # normalize for comparison
+    match_strings = {normalize_tag(m) for m in match_strings if isinstance(m, str)}
+
+    tag_lookup[tag] = {
+        "category": cat,
+        "match_strings": match_strings
+    }
+
+# -----------------------------------------------------
+# 3. FUNCTION TO CHECK TAG PRESENCE
+# -----------------------------------------------------
+
+def tag_present(match_strings, field_text):
+    """Returns True if ANY of the tag’s match strings appear in the fic’s field"""
+    if pd.isna(field_text):
+        return False
+
+    # split field into items using multiple possible separators
+    items = re.split(r"[;,|\n]", str(field_text))
+    items = [normalize_tag(x) for x in items if x.strip()]
+
+    # return True if any match string is present
+    return any(m in items for m in match_strings)
+
+# -----------------------------------------------------
+# 4. GENERATE FULL TRUE/FALSE PRESENCE MATRIX
+# -----------------------------------------------------
+
+rows = []
+
+for _, fic in df_fics.iterrows():
+    row = fic.to_dict()
+
+    for tag, info in tag_lookup.items():
+        cat = info["category"]
+        match_strings = info["match_strings"]
+
+        fic_field_value = fic.get(cat, "")
+
+        present = tag_present(match_strings, fic_field_value)
+
+        col = f"tag_{tag}"
+        row[col] = present
+
+    rows.append(row)
+
+df_out = pd.DataFrame(rows)
+
+# -----------------------------------------------------
+# 5. SAVE CSV
+# -----------------------------------------------------
+
+df_out.to_csv("Aycock_Erin_Component1_tag_matrix.csv", index=False)
+
+print("✓ Tag-presence matrix created.")
+print("Saved as: Aycock_Erin_Component1_tag_matrix.csv")
+
+```
+
+```{python}
+
+```

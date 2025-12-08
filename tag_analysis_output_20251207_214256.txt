@@ -1,0 +1,2167 @@
+============================================================
+FANFICTION TAG ANALYSIS
+Analysis started: 2025-12-07 21:42:56
+============================================================
+
+============================================================
+ANALYSIS 1: OVERALL TAG FREQUENCY
+============================================================
+
+Total tags appearing at least once: 60
+Total fics in dataset: 250
+
+Top 10 tags by total presence (with tie-breaking rules):
+  Slow Burn ‎: 79 (31.6%)
+  Harry Potter ‎: 78 (31.2%)
+  Angst ‎: 67 (26.8%)
+  Alternate Universe ‎: 65 (26.0%)
+  Fluff and Angst ‎: 59 (23.6%)
+  Oral Sex ‎: 50 (20.0%)
+  Angst with a Happy Ending ‎: 49 (19.6%)
+  Smut ‎: 49 (19.6%)
+  Love ‎: 48 (19.2%)
+  Alternate Universe - Canon Divergence ‎: 47 (18.8%)
+<Figure size 1400x800 with 0 Axes>
+Text(0.5, 0, 'Number of Fics')
+Text(0, 0.5, 'Tags')
+Text(0.5, 1.0, 'Top 10 Most Common Tags Across All Fanfiction')
+Text(79.79, 0, '79 (31.6%)')
+Text(78.79, 1, '78 (31.2%)')
+Text(67.79, 2, '67 (26.8%)')
+Text(65.79, 3, '65 (26.0%)')
+Text(59.79, 4, '59 (23.6%)')
+Text(50.79, 5, '50 (20.0%)')
+Text(49.79, 6, '49 (19.6%)')
+Text(49.79, 7, '49 (19.6%)')
+Text(48.79, 8, '48 (19.2%)')
+Text(47.79, 9, '47 (18.8%)')
+
+============================================================
+ANALYSIS 2: PRIMARY TAG CO-OCCURRENCES
+============================================================
+
+Rating:
+----------------------------------------
+
+Top 10 co-occurring tags with 'Explicit':
+  Oral Sex ‎: 46
+  Blow Jobs ‎: 41
+  Anal Sex ‎: 36
+  Harry Potter ‎: 35
+  Smut ‎: 32
+  Vaginal Sex ‎: 29
+  Slow Burn ‎: 28
+  Fluff and Angst ‎: 24
+  Fluff and Smut ‎: 24
+  Angst with a Happy Ending ‎: 24
+
+Top 13 co-occurring tags with 'General Audiences':
+  Angst ‎: 6
+  Love ‎: 4
+  Alpha/Beta/Omega Dynamics ‎: 4
+  Cute ‎: 3
+  Romance ‎: 3
+  Pining ‎: 3
+  Friendship ‎: 2
+  Smut ‎: 2
+  Fluff ‎: 2
+  Time Travel ‎: 2
+  Slow Burn ‎: 2
+  Harry Potter ‎: 2
+  Established Relationship ‎: 2
+
+Top 10 co-occurring tags with 'Mature':
+  Slow Burn ‎: 25
+  Harry Potter ‎: 24
+  Alternate Universe ‎: 20
+  Alternate Universe - Canon Divergence ‎: 16
+  Love ‎: 15
+  Angst ‎: 14
+  Friendship ‎: 12
+  Fluff ‎: 12
+  Smut ‎: 11
+  Friends to Lovers ‎: 10
+
+Top 14 co-occurring tags with 'Not Rated':
+  Slow Burn ‎: 5
+  Alternate Universe ‎: 4
+  Angst ‎: 4
+  Harry Potter ‎: 4
+  Alternate Universe - Canon Divergence ‎: 4
+  Fluff and Angst ‎: 3
+  Established Relationship ‎: 2
+  Emotional Hurt/Comfort ‎: 2
+  Alternate Universe - Modern Setting ‎: 2
+  Light Angst ‎: 2
+  Marvel ‎: 2
+  Fluff and Smut ‎: 2
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Domestic Fluff ‎: 2
+
+Top 11 co-occurring tags with 'Teen And Up Audiences':
+  Angst ‎: 24
+  Fluff and Angst ‎: 22
+  Slow Burn ‎: 19
+  Alternate Universe ‎: 17
+  Angst with a Happy Ending ‎: 16
+  Love ‎: 16
+  Emotional Hurt/Comfort ‎: 15
+  Light Angst ‎: 14
+  Alternate Universe - Canon Divergence ‎: 13
+  Harry Potter ‎: 13
+  Fluff ‎: 13
+<Figure size 1600x1200 with 0 Axes>
+<matplotlib.collections.PathCollection object at 0x000001C680B80C20>
+<matplotlib.collections.LineCollection object at 0x000001C680B81160>
+{'Explicit': Text(-0.13423607328073622, -0.3250825729039223, 'Explicit'), 'Oral Sex \u200e': Text(0.00834296433757977, -0.3918725271601377, 'Oral Sex \u200e'), 'Blow Jobs \u200e': Text(-0.17896078766077728, -0.5014169057649684, 'Blow Jobs \u200e'), 'Anal Sex \u200e': Text(-0.29777512577344223, -0.4751366603090912, 'Anal Sex \u200e'), 'Harry Potter \u200e': Text(-0.16310812053245022, -0.12509574428910536, 'Harry Potter \u200e'), 'Smut \u200e': Text(-0.29699446073760344, -0.2404992028150569, 'Smut \u200e'), 'Vaginal Sex \u200e': Text(0.05899472356303586, -0.48139120387445455, 'Vaginal Sex \u200e'), 'Slow Burn \u200e': Text(-0.11704393663123151, -0.06005674516137376, 'Slow Burn \u200e'), 'Fluff and Angst \u200e': Text(-0.2137465505196276, -0.0718472246976452, 'Fluff and Angst \u200e'), 'Fluff and Smut \u200e': Text(-0.14663795200827814, -0.6101308508976637, 'Fluff and Smut \u200e'), 'Angst with a Happy Ending \u200e': Text(0.004406104208708011, -0.10438668328176043, 'Angst with a Happy Ending \u200e'), 'General Audiences': Text(0.5018757541714421, 0.1679566241992016, 'General Audiences'), 'Angst \u200e': Text(0.08164534750600541, 0.1679964191451638, 'Angst \u200e'), 'Love \u200e': Text(0.044046169255641865, 0.3115436096307559, 'Love \u200e'), 'Alpha/Beta/Omega Dynamics \u200e': Text(0.5739494279544899, -0.41640793155113265, 'Alpha/Beta/Omega Dynamics \u200e'), 'Cute \u200e': Text(0.8623663157365113, -0.22871108843156762, 'Cute \u200e'), 'Romance \u200e': Text(0.1482059851293816, 0.7559497371700712, 'Romance \u200e'), 'Pining \u200e': Text(1.0, 0.2964161675603485, 'Pining \u200e'), 'Mature': Text(-0.1748364071581375, 0.09891507774542428, 'Mature'), 'Alternate Universe \u200e': Text(-0.1488046719606201, 0.22440437982159975, 'Alternate Universe \u200e'), 'Alternate Universe - Canon Divergence \u200e': Text(-0.3357779041116953, 0.2440492725991252, 'Alternate Universe - Canon Divergence \u200e'), 'Friendship \u200e': Text(-0.5426813270574676, 0.20835613273537615, 'Friendship \u200e'), 'Fluff \u200e': Text(-0.2570534885676314, 0.36899989823937474, 'Fluff \u200e'), 'Friends to Lovers \u200e': Text(0.1638806851390049, -0.04479925258525767, 'Friends to Lovers \u200e'), 'Not Rated': Text(-0.3207367929208478, 0.04825303424604509, 'Not Rated'), 'Teen And Up Audiences': Text(-0.0832421733328538, 0.17872862780380258, 'Teen And Up Audiences'), 'Emotional Hurt/Comfort \u200e': Text(0.07387748254942618, 0.46930208877984425, 'Emotional Hurt/Comfort \u200e'), 'Light Angst \u200e': Text(-0.10995518729782658, 0.5359635240470035, 'Light Angst \u200e')}
+Text(0.5, 1.0, 'Rating: Top Co-occurring Tags\n(Orange = Rating, Blue = Co-occurring tags)')
+(np.float64(-0.7046628663985017), np.float64(1.1619815393410342), np.float64(-0.7535693126447759), np.float64(0.8993881989171834))
+
+Archive Warnings:
+----------------------------------------
+
+Top 10 co-occurring tags with 'Creator Chose Not To Use Archive Warnings':
+  Harry Potter ‎: 25
+  Smut ‎: 24
+  Alternate Universe ‎: 22
+  Oral Sex ‎: 21
+  Slow Burn ‎: 20
+  Angst ‎: 20
+  Fluff and Smut ‎: 18
+  Anal Sex ‎: 17
+  Fluff and Angst ‎: 17
+  Blow Jobs ‎: 16
+
+Top 10 co-occurring tags with 'Graphic Depictions Of Violence':
+  Slow Burn ‎: 26
+  Alternate Universe ‎: 24
+  Fluff and Angst ‎: 22
+  Alternate Universe - Canon Divergence ‎: 21
+  Angst ‎: 19
+  Angst with a Happy Ending ‎: 18
+  Love ‎: 18
+  Harry Potter ‎: 17
+  Pining ‎: 17
+  Light Angst ‎: 17
+
+Top 10 co-occurring tags with 'Major Character Death':
+  Fluff and Angst ‎: 10
+  Alternate Universe ‎: 9
+  Angst ‎: 8
+  Angst with a Happy Ending ‎: 8
+  Slow Burn ‎: 8
+  Light Angst ‎: 8
+  Fluff and Smut ‎: 7
+  Love ‎: 7
+  Alternate Universe - Canon Divergence ‎: 6
+  Harry Potter ‎: 5
+
+Top 10 co-occurring tags with 'No Archive Warnings Apply':
+  Slow Burn ‎: 34
+  Harry Potter ‎: 32
+  Angst ‎: 29
+  Alternate Universe ‎: 22
+  Fluff and Angst ‎: 21
+  Oral Sex ‎: 20
+  Blow Jobs ‎: 19
+  Love ‎: 18
+  Angst with a Happy Ending ‎: 18
+  Friendship ‎: 17
+
+Top 12 co-occurring tags with 'Rape/Non-Con':
+  Harry Potter ‎: 7
+  Oral Sex ‎: 6
+  Blow Jobs ‎: 6
+  Alternate Universe - Canon Divergence ‎: 5
+  Smut ‎: 5
+  Fluff and Smut ‎: 4
+  Anal Fingering ‎: 4
+  Slow Burn ‎: 4
+  Anal Sex ‎: 4
+  Vaginal Sex ‎: 3
+  Alternate Universe ‎: 3
+  Alternate Universe - Modern Setting ‎: 3
+
+Top 13 co-occurring tags with 'Underage Sex':
+  Harry Potter ‎: 9
+  Alternate Universe - Canon Divergence ‎: 6
+  Alternate Universe ‎: 5
+  Smut ‎: 4
+  Blow Jobs ‎: 4
+  Oral Sex ‎: 4
+  Angst with a Happy Ending ‎: 4
+  Fluff ‎: 3
+  Fluff and Angst ‎: 3
+  Time Travel ‎: 3
+  Light Angst ‎: 3
+  Anal Sex ‎: 3
+  Slow Burn ‎: 3
+<Figure size 1600x1200 with 0 Axes>
+<matplotlib.collections.PathCollection object at 0x000001C680D0EFD0>
+<matplotlib.collections.LineCollection object at 0x000001C680D0F4D0>
+{'Creator Chose Not To Use Archive Warnings': Text(-0.2282335764928783, -0.06040440127058109, 'Creator Chose Not To Use Archive Warnings'), 'Harry Potter \u200e': Text(-0.013576398538532652, -0.060656971740463285, 'Harry Potter \u200e'), 'Smut \u200e': Text(-0.38874135352045935, 0.1317428589466337, 'Smut \u200e'), 'Alternate Universe \u200e': Text(-0.07244607913793909, -0.16326489593225155, 'Alternate Universe \u200e'), 'Oral Sex \u200e': Text(-0.10429960555021445, 0.04904024014022951, 'Oral Sex \u200e'), 'Slow Burn \u200e': Text(0.03984863018534258, -0.14310803414084, 'Slow Burn \u200e'), 'Angst \u200e': Text(-0.14961649331290447, -0.39533741968970026, 'Angst \u200e'), 'Fluff and Smut \u200e': Text(-0.4614477678361326, -0.14663861993137883, 'Fluff and Smut \u200e'), 'Anal Sex \u200e': Text(-0.36618280151320404, 0.2637263494127604, 'Anal Sex \u200e'), 'Fluff and Angst \u200e': Text(-0.14720717837917505, -0.287026514922752, 'Fluff and Angst \u200e'), 'Blow Jobs \u200e': Text(-0.2771265131429815, -0.12694661980645355, 'Blow Jobs \u200e'), 'Graphic Depictions Of Violence': Text(0.11870271392040918, -0.32100307017261975, 'Graphic Depictions Of Violence'), 'Alternate Universe - Canon Divergence \u200e': Text(0.27445057430647507, -0.13356593127067282, 'Alternate Universe - Canon Divergence \u200e'), 'Angst with a Happy Ending \u200e': Text(0.12224931896426426, -0.45559585780148315, 'Angst with a Happy Ending \u200e'), 'Love \u200e': Text(0.10131966014973276, -0.5790647502583101, 'Love \u200e'), 'Pining \u200e': Text(0.359584244988379, -0.6592680037916374, 'Pining \u200e'), 'Light Angst \u200e': Text(0.2389606335445634, -0.05696737125450752, 'Light Angst \u200e'), 'Major Character Death': Text(-0.03191370373214472, -0.3537898034073324, 'Major Character Death'), 'No Archive Warnings Apply': Text(0.005967396888349635, -0.2732592654767902, 'No Archive Warnings Apply'), 'Friendship \u200e': Text(0.36076469642555403, -0.4652159566863547, 'Friendship \u200e'), 'Rape/Non-Con': Text(-0.15933697841168754, 0.2818875033447451, 'Rape/Non-Con'), 'Anal Fingering \u200e': Text(-0.6145981513342225, 0.7542392740713418, 'Anal Fingering \u200e'), 'Vaginal Sex \u200e': Text(-0.3426034032373827, 1.0, 'Vaginal Sex \u200e'), 'Alternate Universe - Modern Setting \u200e': Text(0.3599465722838524, 0.7052275491770229, 'Alternate Universe - Modern Setting \u200e'), 'Underage Sex': Text(0.12585399984528156, 0.14851202309399186, 'Underage Sex'), 'Fluff \u200e': Text(0.8077043881094084, 0.46509876213280194, 'Fluff \u200e'), 'Time Travel \u200e': Text(0.44197717452824664, 0.881638927234602, 'Time Travel \u200e')}
+Text(0.5, 1.0, 'Archive Warnings: Top Co-occurring Tags\n(Orange = Archive Warnings, Blue = Co-occurring tags)')
+(np.float64(-0.7639399179758037), np.float64(0.9570461547509896), np.float64(-0.8334911441897592), np.float64(1.1742231403981218))
+
+Categories:
+----------------------------------------
+
+Top 11 co-occurring tags with 'F/F':
+  Oral Sex ‎: 13
+  Smut ‎: 11
+  Anal Sex ‎: 11
+  Harry Potter ‎: 11
+  Blow Jobs ‎: 9
+  Alternate Universe - Canon Divergence ‎: 8
+  Vaginal Sex ‎: 8
+  Angst ‎: 6
+  Fluff and Angst ‎: 6
+  Anal Fingering ‎: 6
+  Angst with a Happy Ending ‎: 6
+
+Top 12 co-occurring tags with 'F/M':
+  Harry Potter ‎: 40
+  Oral Sex ‎: 34
+  Slow Burn ‎: 33
+  Smut ‎: 29
+  Blow Jobs ‎: 29
+  Anal Sex ‎: 26
+  Fluff and Angst ‎: 26
+  Vaginal Sex ‎: 25
+  Angst with a Happy Ending ‎: 22
+  Light Angst ‎: 22
+  Fluff and Smut ‎: 22
+  Alternate Universe ‎: 22
+
+Top 13 co-occurring tags with 'Gen':
+  Angst ‎: 21
+  Alternate Universe ‎: 19
+  Slow Burn ‎: 15
+  Love ‎: 14
+  Alpha/Beta/Omega Dynamics ‎: 13
+  Pining ‎: 13
+  Harry Potter ‎: 12
+  Alternate Universe - Canon Divergence ‎: 11
+  Cute ‎: 11
+  Established Relationship ‎: 10
+  Emotional Hurt/Comfort ‎: 10
+  Romance ‎: 10
+  Fluff and Angst ‎: 10
+
+Top 12 co-occurring tags with 'M/M':
+  Slow Burn ‎: 51
+  Harry Potter ‎: 38
+  Angst ‎: 37
+  Fluff and Angst ‎: 31
+  Alternate Universe ‎: 30
+  Angst with a Happy Ending ‎: 26
+  Love ‎: 26
+  Light Angst ‎: 22
+  Alternate Universe - Canon Divergence ‎: 21
+  Pining ‎: 20
+  Oral Sex ‎: 20
+  Fluff ‎: 20
+
+Top 10 co-occurring tags with 'Multi':
+  Oral Sex ‎: 18
+  Anal Sex ‎: 17
+  Blow Jobs ‎: 14
+  Vaginal Sex ‎: 14
+  Harry Potter ‎: 14
+  Smut ‎: 13
+  Alternate Universe ‎: 8
+  Alternate Universe - Canon Divergence ‎: 8
+  Anal Fingering ‎: 7
+  Fluff and Smut ‎: 7
+
+Top 4 co-occurring tags with 'Other':
+  Anal Sex ‎: 2
+  Vaginal Sex ‎: 2
+  Oral Sex ‎: 2
+  Slow Burn ‎: 2
+<Figure size 1600x1200 with 0 Axes>
+<matplotlib.collections.PathCollection object at 0x000001C6885711D0>
+<matplotlib.collections.LineCollection object at 0x000001C6885716D0>
+{'F/F': Text(-0.42439863098872466, -0.10242202200302902, 'F/F'), 'Oral Sex \u200e': Text(-0.29239398715759374, 0.1325724384537939, 'Oral Sex \u200e'), 'Smut \u200e': Text(-0.6575117684023103, -0.17348327324134902, 'Smut \u200e'), 'Anal Sex \u200e': Text(-0.6954126798782155, 0.10836890265616132, 'Anal Sex \u200e'), 'Harry Potter \u200e': Text(-0.14148137811194067, -0.004797294952473924, 'Harry Potter \u200e'), 'Blow Jobs \u200e': Text(-0.6046900826997904, 0.24173222671859054, 'Blow Jobs \u200e'), 'Alternate Universe - Canon Divergence \u200e': Text(-0.04799395595188568, 0.20144015782926417, 'Alternate Universe - Canon Divergence \u200e'), 'Vaginal Sex \u200e': Text(-0.7426459166275041, -0.033595798715714116, 'Vaginal Sex \u200e'), 'Angst \u200e': Text(0.24287951301339678, -0.06230125635244085, 'Angst \u200e'), 'Fluff and Angst \u200e': Text(-0.08122818053152764, -0.1705740700869825, 'Fluff and Angst \u200e'), 'Anal Fingering \u200e': Text(-0.26387163999724655, -0.5891146173764193, 'Anal Fingering \u200e'), 'Angst with a Happy Ending \u200e': Text(-0.28754736078946697, -0.2892536419769167, 'Angst with a Happy Ending \u200e'), 'F/M': Text(-0.34105003015644736, 0.0015005601061695956, 'F/M'), 'Slow Burn \u200e': Text(0.01235921863245417, 0.0008915954084996286, 'Slow Burn \u200e'), 'Light Angst \u200e': Text(-0.1780531473356356, -0.37149557813176, 'Light Angst \u200e'), 'Fluff and Smut \u200e': Text(-0.08628612477599053, 0.36699193169483113, 'Fluff and Smut \u200e'), 'Alternate Universe \u200e': Text(0.03170157780572128, 0.11650613675391237, 'Alternate Universe \u200e'), 'Gen': Text(0.3794551600377907, 0.1149015516814548, 'Gen'), 'Love \u200e': Text(0.4113818168981854, -0.17193983342185373, 'Love \u200e'), 'Alpha/Beta/Omega Dynamics \u200e': Text(0.8425704822355509, 0.3704789110295528, 'Alpha/Beta/Omega Dynamics \u200e'), 'Pining \u200e': Text(0.2159124775366336, -0.3532710716691067, 'Pining \u200e'), 'Cute \u200e': Text(0.2555310344678153, 0.6980655047803207, 'Cute \u200e'), 'Established Relationship \u200e': Text(0.622292951513157, 0.6606584471173459, 'Established Relationship \u200e'), 'Emotional Hurt/Comfort \u200e': Text(1.0, 0.14232527824459779, 'Emotional Hurt/Comfort \u200e'), 'Romance \u200e': Text(0.7432004554976712, -0.4320123845881311, 'Romance \u200e'), 'M/M': Text(0.057772604734695684, -0.13434458496143725, 'M/M'), 'Fluff \u200e': Text(0.49137233766227206, -0.3299683455147149, 'Fluff \u200e'), 'Multi': Text(-0.46186474663106475, 0.06214013051783436, 'Multi')}
+Text(0.5, 1.0, 'Categories: Top Co-occurring Tags\n(Orange = Categories, Blue = Co-occurring tags)')
+(np.float64(-0.925623737873392), np.float64(1.182977821245888), np.float64(-0.724268530202877), np.float64(0.8332194176067783))
+
+Fandoms:
+----------------------------------------
+
+Top 1 co-occurring tags with 'A Certain Magical Index':
+  One Shot ‎: 1
+
+Top 1 co-occurring tags with 'A Certain Scientific Railgun':
+  One Shot ‎: 1
+
+Top 3 co-occurring tags with 'A Court of Thorns and Roses Series - Sarah J. Maas':
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Light Angst ‎: 1
+
+Top 4 co-occurring tags with 'A Song of Ice and Fire & Related Fandoms':
+  Alternate Universe - Canon Divergence ‎: 2
+  Alternate Universe ‎: 1
+  Alternate Universe - Modern Setting ‎: 1
+  First Time ‎: 1
+
+Top 3 co-occurring tags with 'A Song of Ice and Fire - George R. R. Martin':
+  Alternate Universe ‎: 3
+  Alternate Universe - Canon Divergence ‎: 3
+  Slow Burn ‎: 2
+
+Top 3 co-occurring tags with 'Alien: Isolation (Video Game)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 1 co-occurring tags with 'All the Young Dudes - Fandom':
+  Fluff ‎: 1
+
+Top 3 co-occurring tags with 'Ant-Man (Movies)':
+  Alternate Universe ‎: 1
+  Canon-Typical Violence ‎: 1
+  Tony Stark ‎: 1
+
+Top 3 co-occurring tags with 'Arcane: League of Legends (Cartoon 2021)':
+  Fluff ‎: 2
+  Angst ‎: 2
+  Alternate Universe - Modern Setting ‎: 2
+
+Top 4 co-occurring tags with 'Avatar: Legend of Korra':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 1 co-occurring tags with 'Avatar: The Last Airbender':
+  Angst ‎: 1
+
+Top 12 co-occurring tags with 'BTS':
+  방탄소년단 | Bangtan Boys | BTS ‎: 5
+  Alternate Universe ‎: 4
+  Slow Burn ‎: 3
+  Cute ‎: 2
+  Smut ‎: 2
+  Fluff and Angst ‎: 2
+  Romance ‎: 2
+  Friendship ‎: 2
+  Fluff and Smut ‎: 2
+  Domestic Fluff ‎: 2
+  Angst ‎: 2
+  Canon-Typical Violence ‎: 2
+
+Top 12 co-occurring tags with 'Bangtan Boys':
+  방탄소년단 | Bangtan Boys | BTS ‎: 5
+  Alternate Universe ‎: 4
+  Slow Burn ‎: 3
+  Cute ‎: 2
+  Smut ‎: 2
+  Fluff and Angst ‎: 2
+  Romance ‎: 2
+  Friendship ‎: 2
+  Fluff and Smut ‎: 2
+  Domestic Fluff ‎: 2
+  Angst ‎: 2
+  Canon-Typical Violence ‎: 2
+
+Top 1 co-occurring tags with 'Batman (Comics)':
+  Alpha/Beta/Omega Dynamics ‎: 1
+
+Top 7 co-occurring tags with 'Batman - All Media Types':
+  Marvel ‎: 3
+  Alternate Universe - Canon Divergence ‎: 2
+  Crossover ‎: 2
+  Humor ‎: 2
+  Angst ‎: 2
+  Canon-Typical Violence ‎: 2
+  Emotional Hurt/Comfort ‎: 2
+
+Top 3 co-occurring tags with 'BioShock 1 & 2 (Video Games)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 3 co-occurring tags with 'Biohazard':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 4 co-occurring tags with 'Bishoujo Senshi Sailor Moon':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 10 co-occurring tags with 'Boku no Hero Academia':
+  Love ‎: 24
+  Angst ‎: 23
+  Alpha/Beta/Omega Dynamics ‎: 21
+  Pining ‎: 21
+  Cute ‎: 18
+  Slow Burn ‎: 17
+  Romance ‎: 15
+  Established Relationship ‎: 14
+  Fluff ‎: 12
+  Smut ‎: 12
+
+Top 5 co-occurring tags with 'Bungou Stray Dogs':
+  Angst ‎: 2
+  Pining ‎: 2
+  Alternate Universe ‎: 2
+  Slow Burn ‎: 2
+  Mutual Pining ‎: 2
+
+Top 9 co-occurring tags with 'Captain America (Movies)':
+  Tony Stark ‎: 3
+  Marvel ‎: 2
+  Alternate Universe ‎: 2
+  Alternate Universe - Canon Divergence ‎: 1
+  Fluff and Angst ‎: 1
+  Fluff and Smut ‎: 1
+  Domestic Fluff ‎: 1
+  Crack ‎: 1
+  Canon-Typical Violence ‎: 1
+
+Top 4 co-occurring tags with 'Cookie Run (Video Game)':
+  Hurt/Comfort ‎: 1
+  Emotional Hurt/Comfort ‎: 1
+  Slow Burn ‎: 1
+  Canon-Typical Violence ‎: 1
+
+Top 8 co-occurring tags with 'DCU (Comics)':
+  Marvel ‎: 2
+  Crossover ‎: 2
+  Angst ‎: 1
+  Alternate Universe - Canon Divergence ‎: 1
+  Humor ‎: 1
+  Alternate Universe ‎: 1
+  Friends to Lovers ‎: 1
+  Canon-Typical Violence ‎: 1
+
+Top 8 co-occurring tags with 'Danny Phantom':
+  Alternate Universe ‎: 1
+  Anal Sex ‎: 1
+  Harry Potter ‎: 1
+  Oral Sex ‎: 1
+  Friendship ‎: 1
+  Blow Jobs ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 3 co-occurring tags with 'Dark Souls (Video Games)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 3 co-occurring tags with 'Dead Space (Video Games)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 1 co-occurring tags with 'Death Battle (Web Series)':
+  Canon-Typical Violence ‎: 1
+
+Top 9 co-occurring tags with 'Dream SMP':
+  Domestic Fluff ‎: 5
+  Alternate Universe ‎: 5
+  Fluff and Angst ‎: 4
+  Fluff and Smut ‎: 4
+  Angst ‎: 3
+  Fluff ‎: 2
+  Emotional Hurt/Comfort ‎: 2
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Happy Ending ‎: 2
+
+Top 4 co-occurring tags with 'Fallout: New Vegas':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 3 co-occurring tags with 'Five Nights at Freddy's':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 1 co-occurring tags with 'Fullmetal Alchemist - All Media Types':
+  Harry Potter ‎: 1
+
+Top 3 co-occurring tags with 'Game of Thrones (TV)':
+  Alternate Universe ‎: 2
+  Alternate Universe - Canon Divergence ‎: 2
+  Slow Burn ‎: 2
+
+Top 1 co-occurring tags with 'Genshin Impact (Video Game)':
+  原神 | Genshin Impact: 2
+
+Top 4 co-occurring tags with 'Girls' Last Tour (Anime)':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 2 co-occurring tags with 'Guardians of the Galaxy (Comics)':
+  Marvel Cinematic Universe ‎: 1
+  Marvel ‎: 1
+
+Top 2 co-occurring tags with 'Guardians of the Galaxy - All Media Types':
+  Marvel Cinematic Universe ‎: 1
+  Marvel ‎: 1
+
+Top 2 co-occurring tags with 'Haikyuu!!':
+  Fluff ‎: 2
+  Angst ‎: 2
+
+Top 2 co-occurring tags with 'Hannibal (TV)':
+  Slow Burn ‎: 2
+  Oral Sex ‎: 2
+
+Top 11 co-occurring tags with 'Harry Potter - J. K. Rowling':
+  Harry Potter ‎: 78
+  Slow Burn ‎: 40
+  Angst with a Happy Ending ‎: 31
+  Fluff and Angst ‎: 30
+  Light Angst ‎: 28
+  Oral Sex ‎: 23
+  Alternate Universe ‎: 22
+  Blow Jobs ‎: 21
+  Smut ‎: 21
+  Alternate Universe - Canon Divergence ‎: 20
+  Fluff and Smut ‎: 20
+
+Top 1 co-occurring tags with 'Hell's Kitchen (US TV) RPF':
+  Fluff ‎: 1
+
+Top 1 co-occurring tags with 'Hotel Hell RPF':
+  Fluff ‎: 1
+
+Top 6 co-occurring tags with 'Iron Man (Movies)':
+  Alternate Universe ‎: 2
+  Tony Stark ‎: 2
+  Alternate Universe - Canon Divergence ‎: 1
+  Crack ‎: 1
+  Marvel ‎: 1
+  Canon-Typical Violence ‎: 1
+
+Top 4 co-occurring tags with 'Kill la Kill (Anime & Manga)':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 4 co-occurring tags with 'Mahou Shoujo Madoka Magika':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 10 co-occurring tags with 'Marvel':
+  Marvel ‎: 2
+  Marvel Cinematic Universe ‎: 2
+  Hurt/Comfort ‎: 1
+  Angst ‎: 1
+  Alternate Universe ‎: 1
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe - Modern Setting ‎: 1
+  Happy Ending ‎: 1
+  Canon-Typical Violence ‎: 1
+  Time Travel ‎: 1
+
+Top 8 co-occurring tags with 'Marvel (Comics)':
+  Marvel ‎: 2
+  Smut ‎: 1
+  Marvel Cinematic Universe ‎: 1
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+  Vaginal Sex ‎: 1
+
+Top 2 co-occurring tags with 'Marvel (Movies)':
+  Marvel Cinematic Universe ‎: 1
+  Marvel ‎: 1
+
+Top 12 co-occurring tags with 'Marvel Cinematic Universe':
+  Marvel ‎: 10
+  Tony Stark ‎: 7
+  Alternate Universe - Canon Divergence ‎: 4
+  Alternate Universe ‎: 4
+  Angst ‎: 4
+  Fluff and Angst ‎: 3
+  Emotional Hurt/Comfort ‎: 3
+  Hurt/Comfort ‎: 3
+  Happy Ending ‎: 3
+  Fluff and Smut ‎: 3
+  Harry Potter ‎: 3
+  Complete ‎: 3
+
+Top 1 co-occurring tags with 'MasterChef (TV) RPF':
+  Fluff ‎: 1
+
+Top 1 co-occurring tags with 'MasterChef (UK) RPF':
+  Fluff ‎: 1
+
+Top 1 co-occurring tags with 'MasterChef (US) RPF':
+  Fluff ‎: 1
+
+Top 1 co-occurring tags with 'Merlin (TV)':
+  Fluff ‎: 1
+
+Top 6 co-occurring tags with 'Merlin - Fandom':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Alternate Universe - Modern Setting ‎: 1
+  Friends to Lovers ‎: 1
+  Friendship ‎: 1
+  Love ‎: 1
+
+Top 7 co-occurring tags with 'Minecraft (Video Game)':
+  Angst ‎: 4
+  Alternate Universe ‎: 3
+  Emotional Hurt/Comfort ‎: 3
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Happy Ending ‎: 2
+  Domestic Fluff ‎: 2
+  Hurt/Comfort ‎: 2
+
+Top 10 co-occurring tags with 'My Hero Academia':
+  Love ‎: 24
+  Angst ‎: 23
+  Alpha/Beta/Omega Dynamics ‎: 21
+  Pining ‎: 21
+  Cute ‎: 18
+  Slow Burn ‎: 17
+  Romance ‎: 15
+  Established Relationship ‎: 14
+  Fluff ‎: 12
+  Smut ‎: 12
+
+Top 8 co-occurring tags with 'My Hero Academia (Anime & Manga)':
+  Angst ‎: 1
+  Romance ‎: 1
+  Slow Burn ‎: 1
+  Pining ‎: 1
+  Alpha/Beta/Omega Dynamics ‎: 1
+  Happy Ending ‎: 1
+  Canon-Typical Violence ‎: 1
+  Love ‎: 1
+
+Top 1 co-occurring tags with 'Módào Zǔshī (Audio Drama)':
+  Fluff ‎: 1
+
+Top 9 co-occurring tags with 'Módào Zǔshī (Cartoon)':
+  Angst ‎: 2
+  Cute ‎: 2
+  Established Relationship ‎: 2
+  Pining ‎: 2
+  Post-Canon ‎: 2
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Time Travel ‎: 2
+  Friendship ‎: 2
+  Slow Burn ‎: 2
+
+Top 11 co-occurring tags with 'Módào Zǔshī - Mòxiāng Tóngxiù':
+  Angst ‎: 2
+  Established Relationship ‎: 2
+  Alternate Universe - Canon Divergence ‎: 2
+  Time Travel ‎: 2
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Alternate Universe ‎: 2
+  Cute ‎: 2
+  Pining ‎: 2
+  Post-Canon ‎: 2
+  Friendship ‎: 2
+  Slow Burn ‎: 2
+
+Top 9 co-occurring tags with 'Módào Zǔshī Q (Cartoon)':
+  Angst ‎: 1
+  Established Relationship ‎: 1
+  Cute ‎: 1
+  Slow Burn ‎: 1
+  Friendship ‎: 1
+  Post-Canon ‎: 1
+  Pining ‎: 1
+  Alpha/Beta/Omega Dynamics ‎: 1
+  Time Travel ‎: 1
+
+Top 8 co-occurring tags with 'Naruto':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Anal Sex ‎: 1
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Oral Sex ‎: 1
+  Light Angst ‎: 1
+  Blow Jobs ‎: 1
+
+Top 4 co-occurring tags with 'Neon Genesis Evangelion':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 10 co-occurring tags with 'Norse Religion & Lore':
+  Angst ‎: 1
+  Hurt/Comfort ‎: 1
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Alternate Universe - Modern Setting ‎: 1
+  Marvel Cinematic Universe ‎: 1
+  Happy Ending ‎: 1
+  Marvel ‎: 1
+  Canon-Typical Violence ‎: 1
+  Time Travel ‎: 1
+
+Top 7 co-occurring tags with 'One Direction (Band)':
+  Smut ‎: 3
+  Fluff ‎: 2
+  Alternate Universe ‎: 2
+  Anal Sex ‎: 2
+  First Kiss ‎: 2
+  Anal Fingering ‎: 2
+  Oral Sex ‎: 2
+
+Top 8 co-occurring tags with 'Original Work':
+  Vaginal Sex ‎: 8
+  Oral Sex ‎: 6
+  Anal Sex ‎: 6
+  Blow Jobs ‎: 6
+  Anal Fingering ‎: 3
+  Original Female Character: 2
+  Alternate Universe ‎: 2
+  Original Male Character: 2
+
+Top 3 co-occurring tags with 'Outlast (Video Games)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 10 co-occurring tags with 'Percy Jackson and the Olympians - Rick Riordan':
+  Smut ‎: 1
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Friends to Lovers ‎: 1
+  Canon Compliant ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+  Canon-Typical Violence ‎: 1
+  Time Travel ‎: 1
+  Vaginal Sex ‎: 1
+
+Top 7 co-occurring tags with 'Persona 5':
+  Fluff ‎: 1
+  Angst ‎: 1
+  Romance ‎: 1
+  Cute ‎: 1
+  Pining ‎: 1
+  Alpha/Beta/Omega Dynamics ‎: 1
+  Love ‎: 1
+
+Top 4 co-occurring tags with 'Pretty Guardian Sailor Moon (Anime & Manga)':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 3 co-occurring tags with 'Prey (Video Game 2017)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 4 co-occurring tags with 'Puella Magi Madoka Magica':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 1 co-occurring tags with 'Quánzhí Gāoshǒu - Húdié Lán':
+  Alpha/Beta/Omega Dynamics ‎: 1
+
+Top 5 co-occurring tags with 'RWBY':
+  Anal Sex ‎: 2
+  Smut ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 4 co-occurring tags with 'Ranma 1/2':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 4 co-occurring tags with 'Re:Zero Starting Life in Another World (Anime)':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Domestic Fluff ‎: 1
+  Fluff and Smut ‎: 1
+
+Top 4 co-occurring tags with 'Re:ゼロから始める異世界生活':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Domestic Fluff ‎: 1
+  Fluff and Smut ‎: 1
+
+Top 3 co-occurring tags with 'Resident Evil (Gameverse)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 1 co-occurring tags with 'SK8 the Infinity (Anime)':
+  Angst ‎: 1
+
+Top 7 co-occurring tags with 'Shadow and Bone (TV)':
+  Fluff ‎: 1
+  Smut ‎: 1
+  Romance ‎: 1
+  Fluff and Angst ‎: 1
+  Domestic Fluff ‎: 1
+  Friends to Lovers ‎: 1
+  Fluff and Smut ‎: 1
+
+Top 4 co-occurring tags with 'Shoujo Shuumatsu Ryokou':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 7 co-occurring tags with 'Six of Crows Series - Leigh Bardugo':
+  Fluff ‎: 1
+  Smut ‎: 1
+  Romance ‎: 1
+  Fluff and Angst ‎: 1
+  Domestic Fluff ‎: 1
+  Friends to Lovers ‎: 1
+  Fluff and Smut ‎: 1
+
+Top 3 co-occurring tags with 'Slender (Parsec Productions Video Games)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Alternate Universe ‎: 1
+  Love ‎: 1
+
+Top 7 co-occurring tags with 'Spider-Man (Comicverse)':
+  Smut ‎: 1
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+  Marvel ‎: 1
+  Vaginal Sex ‎: 1
+
+Top 4 co-occurring tags with 'Spider-Man (Tom Holland Movies)':
+  Marvel ‎: 4
+  Crossover ‎: 2
+  Angst ‎: 2
+  Alternate Universe ‎: 2
+
+Top 7 co-occurring tags with 'Spider-Man (Ultimateverse)':
+  Smut ‎: 1
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+  Marvel ‎: 1
+  Vaginal Sex ‎: 1
+
+Top 5 co-occurring tags with 'Spider-Man - All Media Types':
+  Marvel ‎: 4
+  Alternate Universe - Canon Divergence ‎: 3
+  Hurt/Comfort ‎: 2
+  Emotional Hurt/Comfort ‎: 2
+  Tony Stark ‎: 2
+
+Top 10 co-occurring tags with 'Spider-Man: Homecoming (2017)':
+  Tony Stark ‎: 2
+  Marvel ‎: 2
+  Alternate Universe - Canon Divergence ‎: 1
+  Hurt/Comfort ‎: 1
+  Fluff and Angst ‎: 1
+  Emotional Hurt/Comfort ‎: 1
+  Slow Burn ‎: 1
+  Alternate Universe - Modern Setting ‎: 1
+  Fluff and Smut ‎: 1
+  Domestic Fluff ‎: 1
+
+Top 5 co-occurring tags with 'Star Wars - All Media Types':
+  Smut ‎: 1
+  Oral Sex ‎: 1
+  Reader ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+
+Top 1 co-occurring tags with 'Supernatural':
+  Alternate Universe ‎: 1
+
+Top 1 co-occurring tags with 'Sweater Weather - Lumosinlove':
+  Smut ‎: 1
+
+Top 6 co-occurring tags with 'TOMORROW X TOGETHER':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Friendship ‎: 1
+  Light Angst ‎: 1
+  Love ‎: 1
+
+Top 6 co-occurring tags with 'TXT (Korea Band)':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Friendship ‎: 1
+  Light Angst ‎: 1
+  Love ‎: 1
+
+Top 1 co-occurring tags with 'Teen Titans (Animated Series)':
+  Alpha/Beta/Omega Dynamics ‎: 1
+
+Top 7 co-occurring tags with 'Teen Wolf (TV)':
+  Angst ‎: 1
+  Alternate Universe ‎: 1
+  Emotional Hurt/Comfort ‎: 1
+  Slow Burn ‎: 1
+  Original Female Character: 1
+  Happy Ending ‎: 1
+  Original Male Character: 1
+
+Top 1 co-occurring tags with 'The Amazing Spider-Man (Movies - Webb)':
+  Complete ‎: 1
+
+Top 13 co-occurring tags with 'The Avengers (Marvel Movies)':
+  Marvel ‎: 7
+  Tony Stark ‎: 7
+  Alternate Universe ‎: 4
+  Alternate Universe - Canon Divergence ‎: 3
+  Emotional Hurt/Comfort ‎: 3
+  Angst ‎: 3
+  Complete ‎: 3
+  Harry Potter ‎: 3
+  Slow Burn ‎: 2
+  Hurt/Comfort ‎: 2
+  Fluff and Angst ‎: 2
+  Angst with a Happy Ending ‎: 2
+  Happy Ending ‎: 2
+
+Top 7 co-occurring tags with 'The Grisha Trilogy - Leigh Bardugo':
+  Fluff ‎: 1
+  Smut ‎: 1
+  Romance ‎: 1
+  Fluff and Angst ‎: 1
+  Domestic Fluff ‎: 1
+  Friends to Lovers ‎: 1
+  Fluff and Smut ‎: 1
+
+Top 10 co-occurring tags with 'The Heroes of Olympus - Rick Riordan':
+  Smut ‎: 1
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Friends to Lovers ‎: 1
+  Canon Compliant ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+  Canon-Typical Violence ‎: 1
+  Time Travel ‎: 1
+  Vaginal Sex ‎: 1
+
+Top 10 co-occurring tags with 'The Hobbit (2012)':
+  Alternate Universe - Canon Divergence ‎: 1
+  Fluff and Angst ‎: 1
+  Alternate Universe - Modern Setting ‎: 1
+  Slow Burn ‎: 1
+  Domestic Fluff ‎: 1
+  Friends to Lovers ‎: 1
+  Friendship ‎: 1
+  Fluff and Smut ‎: 1
+  Time Travel ‎: 1
+  Love ‎: 1
+
+Top 6 co-occurring tags with 'The Hobbit (Jackson Movies)':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Slow Burn ‎: 1
+  Light Angst ‎: 1
+  Happy Ending ‎: 1
+
+Top 2 co-occurring tags with 'The Hobbit - All Media Types':
+  Slow Burn ‎: 2
+  Fluff and Angst ‎: 2
+
+Top 2 co-occurring tags with 'The Hobbit - J. R. R. Tolkien':
+  Slow Burn ‎: 2
+  Fluff and Angst ‎: 2
+
+Top 6 co-occurring tags with 'The Lord of the Rings (Movies)':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Slow Burn ‎: 1
+  Light Angst ‎: 1
+  Happy Ending ‎: 1
+
+Top 6 co-occurring tags with 'The Lord of the Rings - All Media Types':
+  Angst ‎: 1
+  Fluff and Angst ‎: 1
+  Angst with a Happy Ending ‎: 1
+  Slow Burn ‎: 1
+  Light Angst ‎: 1
+  Happy Ending ‎: 1
+
+Top 5 co-occurring tags with 'The Mandalorian (TV)':
+  Smut ‎: 1
+  Oral Sex ‎: 1
+  Reader ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+
+Top 4 co-occurring tags with 'The Owl House (Cartoon)':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 5 co-occurring tags with 'The Scum Villain's Self-Saving System - Mòxiāng Tóngxiù':
+  Fluff and Angst ‎: 1
+  Slow Burn ‎: 1
+  Domestic Fluff ‎: 1
+  Fluff and Smut ‎: 1
+  Time Travel ‎: 1
+
+Top 7 co-occurring tags with 'The Spectacular Spider-Man (Cartoon)':
+  Smut ‎: 1
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Fluff and Smut ‎: 1
+  Blow Jobs ‎: 1
+  Marvel ‎: 1
+  Vaginal Sex ‎: 1
+
+Top 9 co-occurring tags with 'The Untamed (TV)':
+  Angst ‎: 1
+  Established Relationship ‎: 1
+  Cute ‎: 1
+  Slow Burn ‎: 1
+  Friendship ‎: 1
+  Post-Canon ‎: 1
+  Pining ‎: 1
+  Alpha/Beta/Omega Dynamics ‎: 1
+  Time Travel ‎: 1
+
+Top 4 co-occurring tags with 'Thor (Movies)':
+  Alternate Universe - Canon Divergence ‎: 2
+  Alternate Universe ‎: 2
+  Marvel ‎: 2
+  Happy Ending ‎: 2
+
+Top 6 co-occurring tags with 'Tiān Guān Cì Fú - Mòxiāng Tóngxiù':
+  Anal Sex ‎: 1
+  Emotional Hurt/Comfort ‎: 1
+  Oral Sex ‎: 1
+  Original Female Character: 1
+  Blow Jobs ‎: 1
+  Original Male Character: 1
+
+Top 1 co-occurring tags with 'Toaru Kagaku no Railgun':
+  One Shot ‎: 1
+
+Top 1 co-occurring tags with 'Toaru Majutsu no Index':
+  One Shot ‎: 1
+
+Top 6 co-occurring tags with 'Video Blogging RPF':
+  Angst ‎: 2
+  Hurt/Comfort ‎: 2
+  Fluff ‎: 1
+  Alternate Universe ‎: 1
+  Emotional Hurt/Comfort ‎: 1
+  Domestic Fluff ‎: 1
+
+Top 1 co-occurring tags with 'Wednesday (TV 2022)':
+  Fluff ‎: 1
+
+Top 4 co-occurring tags with 'Worm - Wildbow':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 3 co-occurring tags with 'X-Men: Days of Future Past (2014) - Fandom':
+  Oral Sex ‎: 1
+  Blow Jobs ‎: 1
+  Anal Fingering ‎: 1
+
+Top 3 co-occurring tags with 'X-Men: First Class (2011) - Fandom':
+  Oral Sex ‎: 1
+  Blow Jobs ‎: 1
+  Anal Fingering ‎: 1
+
+Top 1 co-occurring tags with 'Young Justice (Cartoon)':
+  Alpha/Beta/Omega Dynamics ‎: 1
+
+Top 1 co-occurring tags with 'Yuri!!! on Ice (Anime)':
+  Fluff ‎: 1
+
+Top 1 co-occurring tags with 'better luck next time - Fandom':
+  Angst ‎: 1
+
+Top 5 co-occurring tags with '人渣反派自救系统 - 墨香铜臭':
+  Fluff and Angst ‎: 1
+  Slow Burn ‎: 1
+  Domestic Fluff ‎: 1
+  Fluff and Smut ‎: 1
+  Time Travel ‎: 1
+
+Top 10 co-occurring tags with '僕のヒーローアカデミア':
+  Love ‎: 24
+  Angst ‎: 23
+  Alpha/Beta/Omega Dynamics ‎: 21
+  Pining ‎: 21
+  Cute ‎: 18
+  Slow Burn ‎: 17
+  Romance ‎: 15
+  Established Relationship ‎: 14
+  Fluff ‎: 12
+  Smut ‎: 12
+
+Top 1 co-occurring tags with '全职高手 - 蝴蝶蓝':
+  Alpha/Beta/Omega Dynamics ‎: 1
+
+Top 2 co-occurring tags with '原创 - Fandom':
+  Original Work ‎: 1
+  Plot What Plot/Porn Without Plot ‎: 1
+
+Top 1 co-occurring tags with '原神':
+  原神 | Genshin Impact: 2
+
+Top 6 co-occurring tags with '天官赐福 - 墨香铜臭':
+  Anal Sex ‎: 1
+  Emotional Hurt/Comfort ‎: 1
+  Oral Sex ‎: 1
+  Original Female Character: 1
+  Blow Jobs ‎: 1
+  Original Male Character: 1
+
+Top 4 co-occurring tags with '少女終末旅行':
+  Anal Sex ‎: 1
+  Oral Sex ‎: 1
+  Vaginal Sex ‎: 1
+  Anal Fingering ‎: 1
+
+Top 5 co-occurring tags with '文豪ストレイドッグス':
+  Angst ‎: 2
+  Pining ‎: 2
+  Alternate Universe ‎: 2
+  Slow Burn ‎: 2
+  Mutual Pining ‎: 2
+
+Top 9 co-occurring tags with '陈情令':
+  Angst ‎: 1
+  Established Relationship ‎: 1
+  Cute ‎: 1
+  Slow Burn ‎: 1
+  Friendship ‎: 1
+  Post-Canon ‎: 1
+  Pining ‎: 1
+  Alpha/Beta/Omega Dynamics ‎: 1
+  Time Travel ‎: 1
+
+Top 9 co-occurring tags with '魔道祖师':
+  Angst ‎: 2
+  Cute ‎: 2
+  Established Relationship ‎: 2
+  Pining ‎: 2
+  Post-Canon ‎: 2
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Time Travel ‎: 2
+  Friendship ‎: 2
+  Slow Burn ‎: 2
+
+Top 2 co-occurring tags with '魔道祖师 - Fandom':
+  Angst with a Happy Ending ‎: 1
+  Happy Ending ‎: 1
+
+Top 11 co-occurring tags with '魔道祖师 - 墨香铜臭':
+  Angst ‎: 2
+  Established Relationship ‎: 2
+  Alternate Universe - Canon Divergence ‎: 2
+  Time Travel ‎: 2
+  Alpha/Beta/Omega Dynamics ‎: 2
+  Alternate Universe ‎: 2
+  Cute ‎: 2
+  Pining ‎: 2
+  Post-Canon ‎: 2
+  Friendship ‎: 2
+  Slow Burn ‎: 2
+
+Top 9 co-occurring tags with '魔道祖师Q':
+  Angst ‎: 1
+  Established Relationship ‎: 1
+  Cute ‎: 1
+  Slow Burn ‎: 1
+  Friendship ‎: 1
+  Post-Canon ‎: 1
+  Pining ‎: 1
+  Alpha/Beta/Omega Dynamics ‎: 1
+  Time Travel ‎: 1
+
+Top 12 co-occurring tags with '방탄소년단':
+  방탄소년단 | Bangtan Boys | BTS ‎: 5
+  Alternate Universe ‎: 4
+  Slow Burn ‎: 3
+  Cute ‎: 2
+  Smut ‎: 2
+  Fluff and Angst ‎: 2
+  Romance ‎: 2
+  Friendship ‎: 2
+  Fluff and Smut ‎: 2
+  Domestic Fluff ‎: 2
+  Angst ‎: 2
+  Canon-Typical Violence ‎: 2
+<Figure size 1600x1200 with 0 Axes>
+<matplotlib.collections.PathCollection object at 0x000001C68922AFD0>
+<matplotlib.collections.LineCollection object at 0x000001C68922B110>
+{'A Song of Ice and Fire - George R. R. Martin': Text(-0.16286426412312097, 0.7952721984605537, 'A Song of Ice and Fire - George R. R. Martin'), 'Alternate Universe \u200e': Text(-0.12986189177845897, 0.28788316128400937, 'Alternate Universe \u200e'), 'Alternate Universe - Canon Divergence \u200e': Text(-0.1403579696718382, 0.13332223230619117, 'Alternate Universe - Canon Divergence \u200e'), 'BTS': Text(-0.10194453070359753, 0.6138662421090889, 'BTS'), '방탄소년단 | Bangtan Boys | BTS \u200e': Text(0.33341384895968745, 0.8170614058004648, '방탄소년단 | Bangtan Boys | BTS \u200e'), 'Slow Burn \u200e': Text(0.11871347587131338, 0.08006750094754674, 'Slow Burn \u200e'), 'Bangtan Boys': Text(0.4456346157786524, 0.34963296114563186, 'Bangtan Boys'), 'Batman - All Media Types': Text(-0.668806853913414, -0.7032288323909748, 'Batman - All Media Types'), 'Marvel \u200e': Text(-0.02866828607662515, -0.1614340772109618, 'Marvel \u200e'), 'Boku no Hero Academia': Text(0.42045010528389265, 0.04141602969943608, 'Boku no Hero Academia'), 'Love \u200e': Text(0.597411393897935, 0.10092782601517654, 'Love \u200e'), 'Angst \u200e': Text(0.16715126887046416, 0.15819259332841237, 'Angst \u200e'), 'Alpha/Beta/Omega Dynamics \u200e': Text(0.4992648447498619, 0.21494594384046764, 'Alpha/Beta/Omega Dynamics \u200e'), 'Pining \u200e': Text(0.32384366930289304, -0.03683504834570318, 'Pining \u200e'), 'Cute \u200e': Text(0.5938139186934294, -0.052281420513447995, 'Cute \u200e'), 'Romance \u200e': Text(0.6815949766981458, 0.01636816362265526, 'Romance \u200e'), 'Established Relationship \u200e': Text(0.28359415556381007, 0.24768305652803077, 'Established Relationship \u200e'), 'Fluff \u200e': Text(0.709817161292135, 0.14529821293377565, 'Fluff \u200e'), 'Smut \u200e': Text(0.19202874185237123, -0.12843071557215724, 'Smut \u200e'), 'Captain America (Movies)': Text(0.32706372170492987, -0.7367895401762516, 'Captain America (Movies)'), 'Tony Stark \u200e': Text(-0.31541866336811775, -0.46646962484740656, 'Tony Stark \u200e'), 'Dream SMP': Text(-0.40000297522294326, 0.4086395175514554, 'Dream SMP'), 'Domestic Fluff \u200e': Text(-0.45920514959042164, 0.794042628056763, 'Domestic Fluff \u200e'), 'Fluff and Angst \u200e': Text(-0.49787192707018885, 0.04094133274046912, 'Fluff and Angst \u200e'), 'Fluff and Smut \u200e': Text(-0.47651210763598717, -0.10496422821127255, 'Fluff and Smut \u200e'), 'Harry Potter - J. K. Rowling': Text(-0.21671205007580005, -0.05306228684565036, 'Harry Potter - J. K. Rowling'), 'Harry Potter \u200e': Text(-0.3429885049751457, -0.07216150771726042, 'Harry Potter \u200e'), 'Angst with a Happy Ending \u200e': Text(-0.4327193256544215, 0.09255763315905373, 'Angst with a Happy Ending \u200e'), 'Light Angst \u200e': Text(-0.5081115630576113, -0.19993369706209538, 'Light Angst \u200e'), 'Oral Sex \u200e': Text(-0.24688865928872059, -0.3730583318736304, 'Oral Sex \u200e'), 'Blow Jobs \u200e': Text(-0.14230701616027924, -0.38466368743816653, 'Blow Jobs \u200e'), 'Marvel Cinematic Universe': Text(-0.31031911557390934, 0.07956121932729775, 'Marvel Cinematic Universe'), 'Emotional Hurt/Comfort \u200e': Text(-0.8496223238787329, 0.08916025745860498, 'Emotional Hurt/Comfort \u200e'), 'Hurt/Comfort \u200e': Text(-0.6943158910046923, 0.6600100643613858, 'Hurt/Comfort \u200e'), 'Happy Ending \u200e': Text(-0.35755391891114013, 0.8817434533766249, 'Happy Ending \u200e'), 'Complete \u200e': Text(-0.006263997654085819, -0.5380746722845747, 'Complete \u200e'), 'Minecraft (Video Game)': Text(-0.5370366928476835, 0.3697717298621221, 'Minecraft (Video Game)'), 'My Hero Academia': Text(0.40565919454869753, 0.10499488654731788, 'My Hero Academia'), 'One Direction (Band)': Text(0.4506757410513741, -0.8811305056795941, 'One Direction (Band)'), 'Original Work': Text(0.044688204900082705, -0.719703740707024, 'Original Work'), 'Vaginal Sex \u200e': Text(0.548559494237062, -0.44740158900565286, 'Vaginal Sex \u200e'), 'Anal Sex \u200e': Text(-0.17816627218463324, -1.0, 'Anal Sex \u200e'), 'Anal Fingering \u200e': Text(-0.45769815504839495, -0.8634776861846732, 'Anal Fingering \u200e'), 'Spider-Man (Tom Holland Movies)': Text(0.6734843790742245, 0.33340359087076626, 'Spider-Man (Tom Holland Movies)'), 'Spider-Man - All Media Types': Text(0.31171482218689633, -0.3691652751457976, 'Spider-Man - All Media Types'), 'The Avengers (Marvel Movies)': Text(-0.27983121688835155, -0.17698682496642784, 'The Avengers (Marvel Movies)'), '僕のヒーローアカデミア': Text(0.4423634580705422, 0.08202458355378457, '僕のヒーローアカデミア'), '방탄소년단': Text(0.371108129769913, 0.5304648672916393, '방탄소년단')}
+Text(0.5, 1.0, 'Fandoms: Top Co-occurring Tags\n(Orange = Fandoms, Blue = Co-occurring tags)')
+(np.float64(-1.013363469821674), np.float64(0.8735583072350761), np.float64(-1.1975830626045456), np.float64(1.0793265159811705))
+
+============================================================
+ANALYSIS 3: REMAINING TAG CO-OCCURRENCES
+============================================================
+
+Analyzing co-occurrences for all 60 present tags...
+
+Top 5 co-occurring tags with tag_Slow Burn ‎:
+  Angst ‎: 36
+  Fluff and Angst ‎: 32
+  Harry Potter ‎: 30
+  Pining ‎: 30
+  Love ‎: 30
+
+Top 5 co-occurring tags with tag_Harry Potter ‎:
+  Slow Burn ‎: 30
+  Angst with a Happy Ending ‎: 26
+  Fluff and Angst ‎: 25
+  Light Angst ‎: 24
+  Smut ‎: 19
+
+Top 5 co-occurring tags with tag_Angst ‎:
+  Slow Burn ‎: 36
+  Love ‎: 33
+  Fluff ‎: 32
+  Pining ‎: 30
+  Alternate Universe ‎: 26
+
+Top 5 co-occurring tags with tag_Alternate Universe ‎:
+  Alternate Universe - Canon Divergence ‎: 34
+  Angst ‎: 26
+  Slow Burn ‎: 20
+  Love ‎: 19
+  Harry Potter ‎: 18
+
+Top 5 co-occurring tags with tag_Fluff and Angst ‎:
+  Angst with a Happy Ending ‎: 43
+  Light Angst ‎: 42
+  Fluff and Smut ‎: 33
+  Slow Burn ‎: 32
+  Domestic Fluff ‎: 26
+
+Top 5 co-occurring tags with tag_Oral Sex ‎:
+  Blow Jobs ‎: 44
+  Anal Sex ‎: 37
+  Vaginal Sex ‎: 28
+  Anal Fingering ‎: 27
+  Smut ‎: 20
+
+Top 5 co-occurring tags with tag_Angst with a Happy Ending ‎:
+  Fluff and Angst ‎: 43
+  Light Angst ‎: 42
+  Slow Burn ‎: 27
+  Harry Potter ‎: 26
+  Angst ‎: 21
+
+Top 6 co-occurring tags with tag_Smut ‎:
+  Fluff and Smut ‎: 27
+  Fluff ‎: 20
+  Oral Sex ‎: 20
+  Friendship ‎: 19
+  Harry Potter ‎: 19
+  Fluff and Angst ‎: 19
+
+Top 5 co-occurring tags with tag_Love ‎:
+  Angst ‎: 33
+  Slow Burn ‎: 30
+  Friendship ‎: 27
+  Pining ‎: 26
+  Alpha/Beta/Omega Dynamics ‎: 21
+
+Top 5 co-occurring tags with tag_Alternate Universe - Canon Divergence ‎:
+  Alternate Universe ‎: 34
+  Harry Potter ‎: 18
+  Slow Burn ‎: 17
+  Alternate Universe - Modern Setting ‎: 15
+  Angst ‎: 15
+
+Top 5 co-occurring tags with tag_Fluff and Smut ‎:
+  Fluff and Angst ‎: 33
+  Smut ‎: 27
+  Domestic Fluff ‎: 25
+  Slow Burn ‎: 19
+  Angst with a Happy Ending ‎: 19
+
+Top 5 co-occurring tags with tag_Blow Jobs ‎:
+  Oral Sex ‎: 44
+  Anal Sex ‎: 32
+  Vaginal Sex ‎: 25
+  Anal Fingering ‎: 24
+  Smut ‎: 17
+
+Top 5 co-occurring tags with tag_Light Angst ‎:
+  Angst with a Happy Ending ‎: 42
+  Fluff and Angst ‎: 42
+  Harry Potter ‎: 24
+  Slow Burn ‎: 24
+  Angst ‎: 18
+
+Top 5 co-occurring tags with tag_Fluff ‎:
+  Angst ‎: 32
+  Smut ‎: 20
+  Love ‎: 20
+  Slow Burn ‎: 19
+  Friendship ‎: 19
+
+Top 5 co-occurring tags with tag_Pining ‎:
+  Angst ‎: 30
+  Slow Burn ‎: 30
+  Love ‎: 26
+  Alpha/Beta/Omega Dynamics ‎: 24
+  Cute ‎: 21
+
+Top 5 co-occurring tags with tag_Anal Sex ‎:
+  Oral Sex ‎: 37
+  Blow Jobs ‎: 32
+  Vaginal Sex ‎: 26
+  Anal Fingering ‎: 20
+  Smut ‎: 14
+
+Top 6 co-occurring tags with tag_Friendship ‎:
+  Love ‎: 27
+  Slow Burn ‎: 25
+  Angst ‎: 24
+  Friends to Lovers ‎: 20
+  Fluff ‎: 19
+  Smut ‎: 19
+
+Top 5 co-occurring tags with tag_Emotional Hurt/Comfort ‎:
+  Angst ‎: 19
+  Slow Burn ‎: 17
+  Fluff and Angst ‎: 16
+  Happy Ending ‎: 14
+  Angst with a Happy Ending ‎: 13
+
+Top 5 co-occurring tags with tag_Happy Ending ‎:
+  Angst ‎: 21
+  Slow Burn ‎: 20
+  Angst with a Happy Ending ‎: 18
+  Emotional Hurt/Comfort ‎: 14
+  Fluff and Angst ‎: 14
+
+Top 6 co-occurring tags with tag_Vaginal Sex ‎:
+  Oral Sex ‎: 28
+  Anal Sex ‎: 26
+  Blow Jobs ‎: 25
+  Anal Fingering ‎: 18
+  Harry Potter ‎: 11
+  Smut ‎: 11
+
+Top 5 co-occurring tags with tag_Romance ‎:
+  Angst ‎: 20
+  Slow Burn ‎: 20
+  Pining ‎: 18
+  Alpha/Beta/Omega Dynamics ‎: 17
+  Love ‎: 17
+
+Top 5 co-occurring tags with tag_Alpha/Beta/Omega Dynamics ‎:
+  Angst ‎: 24
+  Pining ‎: 24
+  Cute ‎: 21
+  Love ‎: 21
+  Established Relationship ‎: 18
+
+Top 5 co-occurring tags with tag_Time Travel ‎:
+  Harry Potter ‎: 16
+  Slow Burn ‎: 14
+  Angst ‎: 11
+  Alternate Universe ‎: 11
+  Friendship ‎: 7
+
+Top 6 co-occurring tags with tag_Domestic Fluff ‎:
+  Fluff and Angst ‎: 26
+  Fluff and Smut ‎: 25
+  Slow Burn ‎: 14
+  Angst ‎: 13
+  Fluff ‎: 11
+  Angst with a Happy Ending ‎: 11
+
+Top 6 co-occurring tags with tag_Anal Fingering ‎:
+  Oral Sex ‎: 27
+  Blow Jobs ‎: 24
+  Anal Sex ‎: 20
+  Vaginal Sex ‎: 18
+  Smut ‎: 10
+  Explicit Sexual Content ‎: 10
+
+Top 6 co-occurring tags with tag_Canon-Typical Violence ‎:
+  Slow Burn ‎: 12
+  Alternate Universe ‎: 11
+  Angst ‎: 10
+  Harry Potter ‎: 9
+  Alternate Universe - Canon Divergence ‎: 8
+  Romance ‎: 8
+
+Top 5 co-occurring tags with tag_Friends to Lovers ‎:
+  Friendship ‎: 20
+  Love ‎: 19
+  Slow Burn ‎: 17
+  Fluff and Angst ‎: 12
+  Harry Potter ‎: 11
+
+Top 7 co-occurring tags with tag_Cute ‎:
+  Pining ‎: 21
+  Alpha/Beta/Omega Dynamics ‎: 21
+  Angst ‎: 19
+  Slow Burn ‎: 16
+  Love ‎: 16
+  Romance ‎: 16
+  Established Relationship ‎: 16
+
+Top 5 co-occurring tags with tag_Established Relationship ‎:
+  Alpha/Beta/Omega Dynamics ‎: 18
+  Pining ‎: 17
+  Cute ‎: 16
+  Angst ‎: 15
+  Slow Burn ‎: 14
+
+Top 5 co-occurring tags with tag_Alternate Universe - Modern Setting ‎:
+  Alternate Universe - Canon Divergence ‎: 15
+  Angst ‎: 8
+  Alternate Universe ‎: 8
+  Slow Burn ‎: 7
+  Fluff ‎: 6
+
+Top 5 co-occurring tags with tag_Mutual Pining ‎:
+  Slow Burn ‎: 13
+  Pining ‎: 13
+  Angst with a Happy Ending ‎: 11
+  Angst ‎: 11
+  Fluff and Angst ‎: 10
+
+Top 10 co-occurring tags with tag_Original Female Character:
+  Original Male Character: 16
+  Slow Burn ‎: 9
+  Pining ‎: 6
+  Harry Potter ‎: 6
+  Light Angst ‎: 5
+  Fluff and Angst ‎: 5
+  Angst with a Happy Ending ‎: 5
+  Angst ‎: 5
+  Alternate Universe ‎: 5
+  Love ‎: 5
+
+Top 10 co-occurring tags with tag_Original Male Character:
+  Original Female Character: 16
+  Slow Burn ‎: 9
+  Pining ‎: 6
+  Harry Potter ‎: 6
+  Love ‎: 5
+  Fluff and Angst ‎: 5
+  Angst with a Happy Ending ‎: 5
+  Angst ‎: 5
+  Alternate Universe ‎: 5
+  Light Angst ‎: 5
+
+Top 6 co-occurring tags with tag_Marvel ‎:
+  Tony Stark ‎: 8
+  Alternate Universe - Canon Divergence ‎: 6
+  Alternate Universe ‎: 5
+  Angst ‎: 5
+  Emotional Hurt/Comfort ‎: 4
+  Hurt/Comfort ‎: 4
+
+Top 8 co-occurring tags with tag_Kissing ‎:
+  Slow Burn ‎: 10
+  First Kiss ‎: 9
+  Love ‎: 8
+  Fluff and Angst ‎: 7
+  Angst ‎: 7
+  Blow Jobs ‎: 7
+  Oral Sex ‎: 7
+  Angst with a Happy Ending ‎: 7
+
+Top 8 co-occurring tags with tag_Hurt/Comfort ‎:
+  Angst ‎: 9
+  Emotional Hurt/Comfort ‎: 9
+  Fluff and Angst ‎: 5
+  Slow Burn ‎: 5
+  Alternate Universe ‎: 4
+  Light Angst ‎: 4
+  Angst with a Happy Ending ‎: 4
+  Marvel ‎: 4
+
+Top 5 co-occurring tags with tag_Explicit Sexual Content ‎:
+  Blow Jobs ‎: 11
+  Oral Sex ‎: 11
+  Anal Sex ‎: 10
+  Vaginal Sex ‎: 10
+  Anal Fingering ‎: 10
+
+Top 9 co-occurring tags with tag_Humor ‎:
+  Angst ‎: 9
+  Fluff ‎: 6
+  Alternate Universe - Canon Divergence ‎: 4
+  Fluff and Angst ‎: 4
+  Love ‎: 4
+  Friendship ‎: 4
+  Slow Burn ‎: 4
+  Harry Potter ‎: 4
+  Angst with a Happy Ending ‎: 4
+
+Top 7 co-occurring tags with tag_First Kiss ‎:
+  Slow Burn ‎: 9
+  Kissing ‎: 9
+  Angst with a Happy Ending ‎: 7
+  Fluff ‎: 7
+  Fluff and Angst ‎: 6
+  Light Angst ‎: 6
+  Love ‎: 6
+
+Top 7 co-occurring tags with tag_First Time ‎:
+  Oral Sex ‎: 7
+  Blow Jobs ‎: 7
+  Anal Sex ‎: 7
+  Slow Burn ‎: 6
+  Explicit Sexual Content ‎: 6
+  Anal Fingering ‎: 6
+  Vaginal Sex ‎: 6
+
+Top 9 co-occurring tags with tag_Tony Stark ‎:
+  Marvel ‎: 8
+  Alternate Universe - Canon Divergence ‎: 4
+  Emotional Hurt/Comfort ‎: 4
+  Alternate Universe ‎: 4
+  Hurt/Comfort ‎: 3
+  Complete ‎: 3
+  Harry Potter ‎: 3
+  Angst ‎: 3
+  Fluff and Angst ‎: 3
+
+Top 7 co-occurring tags with tag_Canon Compliant ‎:
+  Angst with a Happy Ending ‎: 5
+  Fluff and Angst ‎: 4
+  Fluff ‎: 4
+  First Kiss ‎: 4
+  Kissing ‎: 4
+  Slow Burn ‎: 4
+  Light Angst ‎: 4
+
+Top 9 co-occurring tags with tag_Crack ‎:
+  Fluff ‎: 2
+  Angst ‎: 2
+  Alternate Universe - Canon Divergence ‎: 2
+  Fluff and Angst ‎: 2
+  Domestic Fluff ‎: 2
+  Angst with a Happy Ending ‎: 2
+  Slow Burn ‎: 2
+  Harry Potter ‎: 2
+  Fluff and Smut ‎: 2
+
+Top 7 co-occurring tags with tag_Complete ‎:
+  Angst with a Happy Ending ‎: 4
+  Harry Potter ‎: 4
+  Slow Burn ‎: 3
+  Tony Stark ‎: 3
+  Happy Ending ‎: 3
+  Marvel ‎: 3
+  Fluff and Angst ‎: 3
+
+Top 5 co-occurring tags with tag_Post-Canon ‎:
+  Slow Burn ‎: 4
+  Angst with a Happy Ending ‎: 3
+  Angst ‎: 3
+  Friendship ‎: 3
+  Pining ‎: 3
+
+Top 11 co-occurring tags with tag_방탄소년단 | Bangtan Boys | BTS ‎:
+  Alternate Universe ‎: 4
+  Slow Burn ‎: 3
+  Cute ‎: 2
+  Angst ‎: 2
+  Romance ‎: 2
+  Smut ‎: 2
+  Fluff and Angst ‎: 2
+  Fluff and Smut ‎: 2
+  Friendship ‎: 2
+  Domestic Fluff ‎: 2
+  Canon-Typical Violence ‎: 2
+
+Top 12 co-occurring tags with tag_Getting Together ‎:
+  Angst ‎: 4
+  Fluff ‎: 3
+  Slow Burn ‎: 3
+  Alternate Universe ‎: 2
+  Love ‎: 2
+  Blow Jobs ‎: 2
+  Fluff and Angst ‎: 2
+  Anal Sex ‎: 2
+  Angst with a Happy Ending ‎: 2
+  Oral Sex ‎: 2
+  Light Angst ‎: 2
+  Friendship ‎: 2
+
+Top 3 co-occurring tags with tag_Not Beta Read ‎:
+  Alternate Universe ‎: 2
+  Slow Burn ‎: 2
+  Harry Potter ‎: 2
+
+Top 1 co-occurring tags with tag_Plot What Plot/Porn Without Plot ‎:
+  One Shot ‎: 1
+
+Top 1 co-occurring tags with tag_Original Characters ‎:
+  Fluff ‎: 1
+
+Top 1 co-occurring tags with tag_原神 | Genshin Impact:
+  Fluff ‎: 1
+
+Top 4 co-occurring tags with tag_Reader ‎:
+  Smut ‎: 2
+  Oral Sex ‎: 2
+  Fluff and Smut ‎: 2
+  Blow Jobs ‎: 2
+
+Top 5 co-occurring tags with tag_Harry Potter - J. K. Rowling ‎:
+  Angst with a Happy Ending ‎: 2
+  Fluff and Angst ‎: 2
+  Light Angst ‎: 2
+  Domestic Fluff ‎: 2
+  Fluff and Smut ‎: 2
+
+Top 1 co-occurring tags with tag_Marvel Cinematic Universe ‎:
+  Marvel ‎: 2
+
+Top 1 co-occurring tags with tag_Crossover ‎:
+  Marvel ‎: 2
+
+Top 5 co-occurring tags with tag_One Shot ‎:
+  Anal Sex ‎: 1
+  Harry Potter ‎: 1
+  Oral Sex ‎: 1
+  Plot What Plot/Porn Without Plot ‎: 1
+  Blow Jobs ‎: 1
+
+Top 1 co-occurring tags with tag_Love Confessions ‎:
+  Fluff ‎: 1
+
+Top 4 co-occurring tags with tag_Work In Progress ‎:
+  Harry Potter ‎: 1
+  Slow Burn ‎: 1
+  Time Travel ‎: 1
+  Not Beta Read ‎: 1
+
+Top 1 co-occurring tags with tag_Original Work ‎:
+  Plot What Plot/Porn Without Plot ‎: 1
+
+Top 1 co-occurring tags with tag_Other Additional Tags to Be Added ‎:
+  Harry Potter ‎: 1
+
+Generating arc plot for top 40 most frequent tags...
+
+============================================================
+ANALYSIS 4: GENERAL CO-OCCURANCE
+============================================================
+[<matplotlib.lines.Line2D object at 0x000001C68AB45590>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB456D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45810>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45950>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45A90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45BD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45D10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45E50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB45F90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB460D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46210>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46350>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46490>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB465D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46710>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46850>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46990>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46D50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46E90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46FD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47110>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46C10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB46AD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47250>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47390>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB474D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47610>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47750>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47890>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB479D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47B10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47C50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47D90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C050>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C190>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C2D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C410>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C550>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C690>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C7D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9C910>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB47ED0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9CA50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9CB90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9CCD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9CE10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9CF50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D090>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D1D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D310>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D450>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D590>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D6D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D810>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9D950>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9DA90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9DBD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9DD10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9DE50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9DF90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E0D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E210>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E350>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E490>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E5D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E710>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E850>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9E990>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9EAD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9EC10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9ED50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9EE90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9EFD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F110>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F250>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F390>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F4D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F610>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F750>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F890>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9F9D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9FB10>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9FC50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9FD90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AB9FED0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08050>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08190>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC082D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08410>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08550>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08690>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC087D0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08910>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08A50>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08B90>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08CD0>]
+[<matplotlib.lines.Line2D object at 0x000001C68AC08E10>]
+<matplotlib.collections.PathCollection object at 0x000001C68AC08F50>
+Text(1.15, 0.0, 'Slow Burn \u200e')
+Text(1.1358415916844085, 0.17989963479626547, 'Harry Potter \u200e')
+Text(1.0937149937394264, 0.3553695435311895, 'Angst \u200e')
+Text(1.024657502816623, 0.5220890747004787, 'Alternate Universe \u200e')
+Text(0.9303695435311895, 0.675953040136344, 'Fluff and Angst \u200e')
+Text(0.8131727983645296, 0.8131727983645296, 'Oral Sex \u200e')
+Text(0.675953040136344, 0.9303695435311895, 'Angst with a Happy Ending \u200e')
+Text(0.5220890747004788, 1.024657502816623, 'Smut \u200e')
+Text(0.35536954353118955, 1.0937149937394264, 'Love \u200e')
+Text(0.17989963479626556, 1.1358415916844085, 'Alternate Universe - Canon Divergence \u200e')
+Text(7.04171909509728e-17, 1.15, 'Fluff and Smut \u200e')
+Text(-0.17989963479626542, 1.1358415916844085, 'Blow Jobs \u200e')
+Text(-0.35536954353118944, 1.0937149937394266, 'Light Angst \u200e')
+Text(-0.5220890747004787, 1.024657502816623, 'Fluff \u200e')
+Text(-0.6759530401363439, 0.9303695435311895, 'Pining \u200e')
+Text(-0.8131727983645295, 0.8131727983645296, 'Anal Sex \u200e')
+Text(-0.9303695435311894, 0.6759530401363442, 'Friendship \u200e')
+Text(-1.024657502816623, 0.5220890747004788, 'Emotional Hurt/Comfort \u200e')
+Text(-1.0937149937394264, 0.3553695435311896, 'Happy Ending \u200e')
+Text(-1.1358415916844082, 0.1798996347962656, 'Vaginal Sex \u200e')
+Text(-1.15, 1.408343819019456e-16, 'Romance \u200e')
+Text(-1.1358415916844085, -0.17989963479626533, 'Alpha/Beta/Omega Dynamics \u200e')
+Text(-1.0937149937394266, -0.3553695435311893, 'Time Travel \u200e')
+Text(-1.024657502816623, -0.5220890747004786, 'Domestic Fluff \u200e')
+Text(-0.9303695435311895, -0.6759530401363439, 'Anal Fingering \u200e')
+Text(-0.8131727983645298, -0.8131727983645295, 'Canon-Typical Violence \u200e')
+Text(-0.6759530401363442, -0.9303695435311894, 'Friends to Lovers \u200e')
+Text(-0.5220890747004789, -1.024657502816623, 'Cute \u200e')
+Text(-0.35536954353118966, -1.0937149937394264, 'Established Relationship \u200e')
+Text(-0.17989963479626567, -1.1358415916844082, 'Alternate Universe - Modern Setting \u200e')
+Text(-2.112515728529184e-16, -1.15, 'Mutual Pining \u200e')
+Text(0.17989963479626525, -1.1358415916844085, 'Original Female Character')
+Text(0.35536954353118927, -1.0937149937394266, 'Original Male Character')
+Text(0.5220890747004786, -1.0246575028166232, 'Marvel \u200e')
+Text(0.6759530401363438, -0.9303695435311896, 'Kissing \u200e')
+Text(0.8131727983645294, -0.8131727983645298, 'Hurt/Comfort \u200e')
+Text(0.9303695435311894, -0.6759530401363443, 'Explicit Sexual Content \u200e')
+Text(1.024657502816623, -0.5220890747004789, 'Humor \u200e')
+Text(1.0937149937394264, -0.3553695435311898, 'First Kiss \u200e')
+Text(1.1358415916844082, -0.17989963479626575, 'First Time \u200e')
+(-1.5, 1.5)
+(-1.5, 1.5)
+(np.float64(-1.5), np.float64(1.5), np.float64(-1.5), np.float64(1.5))
+Text(0.5, 1.0, 'Tag Relationship Arc Plot (Top 40 Most Frequent Tags)\nLine darkness/width = co-occurrence strength (min 3 co-occurrences)')
+
+Top 20 tag pairs with highest co-occurrence:
+  1. Oral Sex ‎ ↔ Blow Jobs ‎: 44 fics
+  2. Fluff and Angst ‎ ↔ Angst with a Happy Ending ‎: 43 fics
+  3. Fluff and Angst ‎ ↔ Light Angst ‎: 42 fics
+  4. Angst with a Happy Ending ‎ ↔ Light Angst ‎: 42 fics
+  5. Oral Sex ‎ ↔ Anal Sex ‎: 37 fics
+  6. Slow Burn ‎ ↔ Angst ‎: 36 fics
+  7. Alternate Universe ‎ ↔ Alternate Universe - Canon Divergence ‎: 34 fics
+  8. Angst ‎ ↔ Love ‎: 33 fics
+  9. Fluff and Angst ‎ ↔ Fluff and Smut ‎: 33 fics
+  10. Slow Burn ‎ ↔ Fluff and Angst ‎: 32 fics
+  11. Angst ‎ ↔ Fluff ‎: 32 fics
+  12. Blow Jobs ‎ ↔ Anal Sex ‎: 32 fics
+  13. Slow Burn ‎ ↔ Harry Potter ‎: 30 fics
+  14. Love ‎ ↔ Slow Burn ‎: 30 fics
+  15. Pining ‎ ↔ Angst ‎: 30 fics
+  16. Pining ‎ ↔ Slow Burn ‎: 30 fics
+  17. Oral Sex ‎ ↔ Vaginal Sex ‎: 28 fics
+  18. Angst with a Happy Ending ‎ ↔ Slow Burn ‎: 27 fics
+  19. Smut ‎ ↔ Fluff and Smut ‎: 27 fics
+  20. Love ‎ ↔ Friendship ‎: 27 fics
+
+============================================================
+HEATMAP: CO-OCCURRENCE MATRIX
+============================================================
+Building co-occurrence matrix for 60 tags...
+  Processing tag 1/60...
+  Processing tag 51/60...
+<Figure size 2000x2000 with 0 Axes>
+<Axes: >
+Text(0.5, 1.0, 'Complete Tag Co-occurrence Heatmap (60 Tags)')
+Text(0.5, 340.2222222222221, 'Tags')
+Text(220.22222222222223, 0.5, 'Tags')
+(array([ 0.5,  1.5,  2.5,  3.5,  4.5,  5.5,  6.5,  7.5,  8.5,  9.5, 10.5,
+       11.5, 12.5, 13.5, 14.5, 15.5, 16.5, 17.5, 18.5, 19.5, 20.5, 21.5,
+       22.5, 23.5, 24.5, 25.5, 26.5, 27.5, 28.5, 29.5, 30.5, 31.5, 32.5,
+       33.5, 34.5, 35.5, 36.5, 37.5, 38.5, 39.5, 40.5, 41.5, 42.5, 43.5,
+       44.5, 45.5, 46.5, 47.5, 48.5, 49.5, 50.5, 51.5, 52.5, 53.5, 54.5,
+       55.5, 56.5, 57.5, 58.5, 59.5]), [Text(0.5, 0, 'Slow Burn \u200e'), Text(1.5, 0, 'Harry Potter \u200e'), Text(2.5, 0, 'Angst \u200e'), Text(3.5, 0, 'Alternate Universe \u200e'), Text(4.5, 0, 'Fluff and Angst \u200e'), Text(5.5, 0, 'Oral Sex \u200e'), Text(6.5, 0, 'Angst with a Happy Ending \u200e'), Text(7.5, 0, 'Smut \u200e'), Text(8.5, 0, 'Love \u200e'), Text(9.5, 0, 'Alternate Universe - Canon Divergence \u200e'), Text(10.5, 0, 'Fluff and Smut \u200e'), Text(11.5, 0, 'Blow Jobs \u200e'), Text(12.5, 0, 'Light Angst \u200e'), Text(13.5, 0, 'Fluff \u200e'), Text(14.5, 0, 'Pining \u200e'), Text(15.5, 0, 'Anal Sex \u200e'), Text(16.5, 0, 'Friendship \u200e'), Text(17.5, 0, 'Emotional Hurt/Comfort \u200e'), Text(18.5, 0, 'Happy Ending \u200e'), Text(19.5, 0, 'Vaginal Sex \u200e'), Text(20.5, 0, 'Romance \u200e'), Text(21.5, 0, 'Alpha/Beta/Omega Dynamics \u200e'), Text(22.5, 0, 'Time Travel \u200e'), Text(23.5, 0, 'Domestic Fluff \u200e'), Text(24.5, 0, 'Anal Fingering \u200e'), Text(25.5, 0, 'Canon-Typical Violence \u200e'), Text(26.5, 0, 'Friends to Lovers \u200e'), Text(27.5, 0, 'Cute \u200e'), Text(28.5, 0, 'Established Relationship \u200e'), Text(29.5, 0, 'Alternate Universe - Modern Setting \u200e'), Text(30.5, 0, 'Mutual Pining \u200e'), Text(31.5, 0, 'Original Female Character'), Text(32.5, 0, 'Original Male Character'), Text(33.5, 0, 'Marvel \u200e'), Text(34.5, 0, 'Kissing \u200e'), Text(35.5, 0, 'Hurt/Comfort \u200e'), Text(36.5, 0, 'Explicit Sexual Content \u200e'), Text(37.5, 0, 'Humor \u200e'), Text(38.5, 0, 'First Kiss \u200e'), Text(39.5, 0, 'First Time \u200e'), Text(40.5, 0, 'Tony Stark \u200e'), Text(41.5, 0, 'Canon Compliant \u200e'), Text(42.5, 0, 'Crack \u200e'), Text(43.5, 0, 'Complete \u200e'), Text(44.5, 0, 'Post-Canon \u200e'), Text(45.5, 0, '방탄소년단 | Bangtan Boys | BTS \u200e'), Text(46.5, 0, 'Getting Together \u200e'), Text(47.5, 0, 'Not Beta Read \u200e'), Text(48.5, 0, 'Plot What Plot/Porn Without Plot \u200e'), Text(49.5, 0, 'Original Characters \u200e'), Text(50.5, 0, '原神 | Genshin Impact'), Text(51.5, 0, 'Reader \u200e'), Text(52.5, 0, 'Harry Potter - J. K. Rowling \u200e'), Text(53.5, 0, 'Marvel Cinematic Universe \u200e'), Text(54.5, 0, 'Crossover \u200e'), Text(55.5, 0, 'One Shot \u200e'), Text(56.5, 0, 'Love Confessions \u200e'), Text(57.5, 0, 'Work In Progress \u200e'), Text(58.5, 0, 'Original Work \u200e'), Text(59.5, 0, 'Other Additional Tags to Be Added \u200e')])
+(array([ 0.5,  1.5,  2.5,  3.5,  4.5,  5.5,  6.5,  7.5,  8.5,  9.5, 10.5,
+       11.5, 12.5, 13.5, 14.5, 15.5, 16.5, 17.5, 18.5, 19.5, 20.5, 21.5,
+       22.5, 23.5, 24.5, 25.5, 26.5, 27.5, 28.5, 29.5, 30.5, 31.5, 32.5,
+       33.5, 34.5, 35.5, 36.5, 37.5, 38.5, 39.5, 40.5, 41.5, 42.5, 43.5,
+       44.5, 45.5, 46.5, 47.5, 48.5, 49.5, 50.5, 51.5, 52.5, 53.5, 54.5,
+       55.5, 56.5, 57.5, 58.5, 59.5]), [Text(0, 0.5, 'Slow Burn \u200e'), Text(0, 1.5, 'Harry Potter \u200e'), Text(0, 2.5, 'Angst \u200e'), Text(0, 3.5, 'Alternate Universe \u200e'), Text(0, 4.5, 'Fluff and Angst \u200e'), Text(0, 5.5, 'Oral Sex \u200e'), Text(0, 6.5, 'Angst with a Happy Ending \u200e'), Text(0, 7.5, 'Smut \u200e'), Text(0, 8.5, 'Love \u200e'), Text(0, 9.5, 'Alternate Universe - Canon Divergence \u200e'), Text(0, 10.5, 'Fluff and Smut \u200e'), Text(0, 11.5, 'Blow Jobs \u200e'), Text(0, 12.5, 'Light Angst \u200e'), Text(0, 13.5, 'Fluff \u200e'), Text(0, 14.5, 'Pining \u200e'), Text(0, 15.5, 'Anal Sex \u200e'), Text(0, 16.5, 'Friendship \u200e'), Text(0, 17.5, 'Emotional Hurt/Comfort \u200e'), Text(0, 18.5, 'Happy Ending \u200e'), Text(0, 19.5, 'Vaginal Sex \u200e'), Text(0, 20.5, 'Romance \u200e'), Text(0, 21.5, 'Alpha/Beta/Omega Dynamics \u200e'), Text(0, 22.5, 'Time Travel \u200e'), Text(0, 23.5, 'Domestic Fluff \u200e'), Text(0, 24.5, 'Anal Fingering \u200e'), Text(0, 25.5, 'Canon-Typical Violence \u200e'), Text(0, 26.5, 'Friends to Lovers \u200e'), Text(0, 27.5, 'Cute \u200e'), Text(0, 28.5, 'Established Relationship \u200e'), Text(0, 29.5, 'Alternate Universe - Modern Setting \u200e'), Text(0, 30.5, 'Mutual Pining \u200e'), Text(0, 31.5, 'Original Female Character'), Text(0, 32.5, 'Original Male Character'), Text(0, 33.5, 'Marvel \u200e'), Text(0, 34.5, 'Kissing \u200e'), Text(0, 35.5, 'Hurt/Comfort \u200e'), Text(0, 36.5, 'Explicit Sexual Content \u200e'), Text(0, 37.5, 'Humor \u200e'), Text(0, 38.5, 'First Kiss \u200e'), Text(0, 39.5, 'First Time \u200e'), Text(0, 40.5, 'Tony Stark \u200e'), Text(0, 41.5, 'Canon Compliant \u200e'), Text(0, 42.5, 'Crack \u200e'), Text(0, 43.5, 'Complete \u200e'), Text(0, 44.5, 'Post-Canon \u200e'), Text(0, 45.5, '방탄소년단 | Bangtan Boys | BTS \u200e'), Text(0, 46.5, 'Getting Together \u200e'), Text(0, 47.5, 'Not Beta Read \u200e'), Text(0, 48.5, 'Plot What Plot/Porn Without Plot \u200e'), Text(0, 49.5, 'Original Characters \u200e'), Text(0, 50.5, '原神 | Genshin Impact'), Text(0, 51.5, 'Reader \u200e'), Text(0, 52.5, 'Harry Potter - J. K. Rowling \u200e'), Text(0, 53.5, 'Marvel Cinematic Universe \u200e'), Text(0, 54.5, 'Crossover \u200e'), Text(0, 55.5, 'One Shot \u200e'), Text(0, 56.5, 'Love Confessions \u200e'), Text(0, 57.5, 'Work In Progress \u200e'), Text(0, 58.5, 'Original Work \u200e'), Text(0, 59.5, 'Other Additional Tags to Be Added \u200e')])
+Heatmap complete!
+
+================================================================================
+COMPREHENSIVE ANALYSIS SUMMARY
+================================================================================
+
+================================================================================
+DATASET OVERVIEW
+================================================================================
+Total fanfictions analyzed: 250
+Total unique tags: 100
+Tags appearing at least once: 60
+Average tags per fic: 5.70
+
+================================================================================
+ANALYSIS 1 SUMMARY: OVERALL TAG FREQUENCY
+================================================================================
+
+Most common tag in dataset: Slow Burn ‎
+  Appears in: 79 fics (31.6% of dataset)
+
+Top 10 tags account for 41.5% of all tag instances in dataset
+
+Top 10 tags in my dataset:
+Rank   Tag                                                      Fics        %       Total AO3 Uses
+-----------------------------------------------------------------------------------------------
+
+================================================================================
+ANALYSIS 2 SUMMARY: PRIMARY TAG CO-OCCURRENCES
+================================================================================
+
+Rating:
+  Number of unique Rating values: 5
+
+  Top co-occurring tags for each Rating value:
+    'Explicit' → Oral Sex ‎ (46 co-occurrences)
+    'General Audiences' → Angst ‎ (6 co-occurrences)
+    'Mature' → Slow Burn ‎ (25 co-occurrences)
+    'Not Rated' → Slow Burn ‎ (5 co-occurrences)
+    'Teen And Up Audiences' → Angst ‎ (24 co-occurrences)
+
+Archive Warnings:
+  Number of unique Archive Warnings values: 6
+
+  Top co-occurring tags for each Archive Warnings value:
+    'Creator Chose Not To Use Archive Warnings' → Harry Potter ‎ (25 co-occurrences)
+    'Graphic Depictions Of Violence' → Slow Burn ‎ (26 co-occurrences)
+    'Major Character Death' → Fluff and Angst ‎ (10 co-occurrences)
+    'No Archive Warnings Apply' → Slow Burn ‎ (34 co-occurrences)
+    'Rape/Non-Con' → Harry Potter ‎ (7 co-occurrences)
+    'Underage Sex' → Harry Potter ‎ (9 co-occurrences)
+
+Categories:
+  Number of unique Categories values: 6
+
+  Top co-occurring tags for each Categories value:
+    'F/F' → Oral Sex ‎ (13 co-occurrences)
+    'F/M' → Harry Potter ‎ (40 co-occurrences)
+    'Gen' → Angst ‎ (21 co-occurrences)
+    'M/M' → Slow Burn ‎ (51 co-occurrences)
+    'Multi' → Oral Sex ‎ (18 co-occurrences)
+    'Other' → Anal Sex ‎ (2 co-occurrences)
+
+Fandoms:
+  Number of unique Fandoms values: 135
+
+  Top co-occurring tags for each Fandoms value:
+    'A Certain Magical Index' → One Shot ‎ (1 co-occurrences)
+    'A Certain Scientific Railgun' → One Shot ‎ (1 co-occurrences)
+    'A Court of Thorns and Roses Series - Sarah J. Maas' → Fluff and Angst ‎ (1 co-occurrences)
+    'A Song of Ice and Fire & Related Fandoms' → Alternate Universe - Canon Divergence ‎ (2 co-occurrences)
+    'A Song of Ice and Fire - George R. R. Martin' → Alternate Universe ‎ (3 co-occurrences)
+    'Alien: Isolation (Video Game)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'All the Young Dudes - Fandom' → Fluff ‎ (1 co-occurrences)
+    'Ant-Man (Movies)' → Alternate Universe ‎ (1 co-occurrences)
+    'Arcane: League of Legends (Cartoon 2021)' → Fluff ‎ (2 co-occurrences)
+    'Avatar: Legend of Korra' → Anal Sex ‎ (1 co-occurrences)
+    'Avatar: The Last Airbender' → Angst ‎ (1 co-occurrences)
+    'BTS' → 방탄소년단 | Bangtan Boys | BTS ‎ (5 co-occurrences)
+    'Bangtan Boys' → 방탄소년단 | Bangtan Boys | BTS ‎ (5 co-occurrences)
+    'Batman (Comics)' → Alpha/Beta/Omega Dynamics ‎ (1 co-occurrences)
+    'Batman - All Media Types' → Marvel ‎ (3 co-occurrences)
+    'BioShock 1 & 2 (Video Games)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Biohazard' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Bishoujo Senshi Sailor Moon' → Anal Sex ‎ (1 co-occurrences)
+    'Boku no Hero Academia' → Love ‎ (24 co-occurrences)
+    'Bungou Stray Dogs' → Angst ‎ (2 co-occurrences)
+    'Captain America (Movies)' → Tony Stark ‎ (3 co-occurrences)
+    'Cookie Run (Video Game)' → Hurt/Comfort ‎ (1 co-occurrences)
+    'DCU (Comics)' → Marvel ‎ (2 co-occurrences)
+    'Danny Phantom' → Alternate Universe ‎ (1 co-occurrences)
+    'Dark Souls (Video Games)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Dead Space (Video Games)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Death Battle (Web Series)' → Canon-Typical Violence ‎ (1 co-occurrences)
+    'Dream SMP' → Domestic Fluff ‎ (5 co-occurrences)
+    'Fallout: New Vegas' → Anal Sex ‎ (1 co-occurrences)
+    'Five Nights at Freddy's' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Fullmetal Alchemist - All Media Types' → Harry Potter ‎ (1 co-occurrences)
+    'Game of Thrones (TV)' → Alternate Universe ‎ (2 co-occurrences)
+    'Genshin Impact (Video Game)' → 原神 | Genshin Impact (2 co-occurrences)
+    'Girls' Last Tour (Anime)' → Anal Sex ‎ (1 co-occurrences)
+    'Guardians of the Galaxy (Comics)' → Marvel Cinematic Universe ‎ (1 co-occurrences)
+    'Guardians of the Galaxy - All Media Types' → Marvel Cinematic Universe ‎ (1 co-occurrences)
+    'Haikyuu!!' → Fluff ‎ (2 co-occurrences)
+    'Hannibal (TV)' → Slow Burn ‎ (2 co-occurrences)
+    'Harry Potter - J. K. Rowling' → Harry Potter ‎ (78 co-occurrences)
+    'Hell's Kitchen (US TV) RPF' → Fluff ‎ (1 co-occurrences)
+    'Hotel Hell RPF' → Fluff ‎ (1 co-occurrences)
+    'Iron Man (Movies)' → Alternate Universe ‎ (2 co-occurrences)
+    'Kill la Kill (Anime & Manga)' → Anal Sex ‎ (1 co-occurrences)
+    'Mahou Shoujo Madoka Magika' → Anal Sex ‎ (1 co-occurrences)
+    'Marvel' → Marvel ‎ (2 co-occurrences)
+    'Marvel (Comics)' → Marvel ‎ (2 co-occurrences)
+    'Marvel (Movies)' → Marvel Cinematic Universe ‎ (1 co-occurrences)
+    'Marvel Cinematic Universe' → Marvel ‎ (10 co-occurrences)
+    'MasterChef (TV) RPF' → Fluff ‎ (1 co-occurrences)
+    'MasterChef (UK) RPF' → Fluff ‎ (1 co-occurrences)
+    'MasterChef (US) RPF' → Fluff ‎ (1 co-occurrences)
+    'Merlin (TV)' → Fluff ‎ (1 co-occurrences)
+    'Merlin - Fandom' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Minecraft (Video Game)' → Angst ‎ (4 co-occurrences)
+    'My Hero Academia' → Love ‎ (24 co-occurrences)
+    'My Hero Academia (Anime & Manga)' → Angst ‎ (1 co-occurrences)
+    'Módào Zǔshī (Audio Drama)' → Fluff ‎ (1 co-occurrences)
+    'Módào Zǔshī (Cartoon)' → Angst ‎ (2 co-occurrences)
+    'Módào Zǔshī - Mòxiāng Tóngxiù' → Angst ‎ (2 co-occurrences)
+    'Módào Zǔshī Q (Cartoon)' → Angst ‎ (1 co-occurrences)
+    'Naruto' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Neon Genesis Evangelion' → Anal Sex ‎ (1 co-occurrences)
+    'Norse Religion & Lore' → Angst ‎ (1 co-occurrences)
+    'One Direction (Band)' → Smut ‎ (3 co-occurrences)
+    'Original Work' → Vaginal Sex ‎ (8 co-occurrences)
+    'Outlast (Video Games)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Percy Jackson and the Olympians - Rick Riordan' → Smut ‎ (1 co-occurrences)
+    'Persona 5' → Fluff ‎ (1 co-occurrences)
+    'Pretty Guardian Sailor Moon (Anime & Manga)' → Anal Sex ‎ (1 co-occurrences)
+    'Prey (Video Game 2017)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Puella Magi Madoka Magica' → Anal Sex ‎ (1 co-occurrences)
+    'Quánzhí Gāoshǒu - Húdié Lán' → Alpha/Beta/Omega Dynamics ‎ (1 co-occurrences)
+    'RWBY' → Anal Sex ‎ (2 co-occurrences)
+    'Ranma 1/2' → Anal Sex ‎ (1 co-occurrences)
+    'Re:Zero Starting Life in Another World (Anime)' → Angst ‎ (1 co-occurrences)
+    'Re:ゼロから始める異世界生活' → Angst ‎ (1 co-occurrences)
+    'Resident Evil (Gameverse)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'SK8 the Infinity (Anime)' → Angst ‎ (1 co-occurrences)
+    'Shadow and Bone (TV)' → Fluff ‎ (1 co-occurrences)
+    'Shoujo Shuumatsu Ryokou' → Anal Sex ‎ (1 co-occurrences)
+    'Six of Crows Series - Leigh Bardugo' → Fluff ‎ (1 co-occurrences)
+    'Slender (Parsec Productions Video Games)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'Spider-Man (Comicverse)' → Smut ‎ (1 co-occurrences)
+    'Spider-Man (Tom Holland Movies)' → Marvel ‎ (4 co-occurrences)
+    'Spider-Man (Ultimateverse)' → Smut ‎ (1 co-occurrences)
+    'Spider-Man - All Media Types' → Marvel ‎ (4 co-occurrences)
+    'Spider-Man: Homecoming (2017)' → Tony Stark ‎ (2 co-occurrences)
+    'Star Wars - All Media Types' → Smut ‎ (1 co-occurrences)
+    'Supernatural' → Alternate Universe ‎ (1 co-occurrences)
+    'Sweater Weather - Lumosinlove' → Smut ‎ (1 co-occurrences)
+    'TOMORROW X TOGETHER' → Angst ‎ (1 co-occurrences)
+    'TXT (Korea Band)' → Angst ‎ (1 co-occurrences)
+    'Teen Titans (Animated Series)' → Alpha/Beta/Omega Dynamics ‎ (1 co-occurrences)
+    'Teen Wolf (TV)' → Angst ‎ (1 co-occurrences)
+    'The Amazing Spider-Man (Movies - Webb)' → Complete ‎ (1 co-occurrences)
+    'The Avengers (Marvel Movies)' → Marvel ‎ (7 co-occurrences)
+    'The Grisha Trilogy - Leigh Bardugo' → Fluff ‎ (1 co-occurrences)
+    'The Heroes of Olympus - Rick Riordan' → Smut ‎ (1 co-occurrences)
+    'The Hobbit (2012)' → Alternate Universe - Canon Divergence ‎ (1 co-occurrences)
+    'The Hobbit (Jackson Movies)' → Angst ‎ (1 co-occurrences)
+    'The Hobbit - All Media Types' → Slow Burn ‎ (2 co-occurrences)
+    'The Hobbit - J. R. R. Tolkien' → Slow Burn ‎ (2 co-occurrences)
+    'The Lord of the Rings (Movies)' → Angst ‎ (1 co-occurrences)
+    'The Lord of the Rings - All Media Types' → Angst ‎ (1 co-occurrences)
+    'The Mandalorian (TV)' → Smut ‎ (1 co-occurrences)
+    'The Owl House (Cartoon)' → Anal Sex ‎ (1 co-occurrences)
+    'The Scum Villain's Self-Saving System - Mòxiāng Tóngxiù' → Fluff and Angst ‎ (1 co-occurrences)
+    'The Spectacular Spider-Man (Cartoon)' → Smut ‎ (1 co-occurrences)
+    'The Untamed (TV)' → Angst ‎ (1 co-occurrences)
+    'Thor (Movies)' → Alternate Universe - Canon Divergence ‎ (2 co-occurrences)
+    'Tiān Guān Cì Fú - Mòxiāng Tóngxiù' → Anal Sex ‎ (1 co-occurrences)
+    'Toaru Kagaku no Railgun' → One Shot ‎ (1 co-occurrences)
+    'Toaru Majutsu no Index' → One Shot ‎ (1 co-occurrences)
+    'Video Blogging RPF' → Angst ‎ (2 co-occurrences)
+    'Wednesday (TV 2022)' → Fluff ‎ (1 co-occurrences)
+    'Worm - Wildbow' → Anal Sex ‎ (1 co-occurrences)
+    'X-Men: Days of Future Past (2014) - Fandom' → Oral Sex ‎ (1 co-occurrences)
+    'X-Men: First Class (2011) - Fandom' → Oral Sex ‎ (1 co-occurrences)
+    'Young Justice (Cartoon)' → Alpha/Beta/Omega Dynamics ‎ (1 co-occurrences)
+    'Yuri!!! on Ice (Anime)' → Fluff ‎ (1 co-occurrences)
+    'better luck next time - Fandom' → Angst ‎ (1 co-occurrences)
+    '人渣反派自救系统 - 墨香铜臭' → Fluff and Angst ‎ (1 co-occurrences)
+    '僕のヒーローアカデミア' → Love ‎ (24 co-occurrences)
+    '全职高手 - 蝴蝶蓝' → Alpha/Beta/Omega Dynamics ‎ (1 co-occurrences)
+    '原创 - Fandom' → Original Work ‎ (1 co-occurrences)
+    '原神' → 原神 | Genshin Impact (2 co-occurrences)
+    '天官赐福 - 墨香铜臭' → Anal Sex ‎ (1 co-occurrences)
+    '少女終末旅行' → Anal Sex ‎ (1 co-occurrences)
+    '文豪ストレイドッグス' → Angst ‎ (2 co-occurrences)
+    '陈情令' → Angst ‎ (1 co-occurrences)
+    '魔道祖师' → Angst ‎ (2 co-occurrences)
+    '魔道祖师 - Fandom' → Angst with a Happy Ending ‎ (1 co-occurrences)
+    '魔道祖师 - 墨香铜臭' → Angst ‎ (2 co-occurrences)
+    '魔道祖师Q' → Angst ‎ (1 co-occurrences)
+    '방탄소년단' → 방탄소년단 | Bangtan Boys | BTS ‎ (5 co-occurrences)
+
+================================================================================
+ANALYSIS 3 SUMMARY: REMAINING TAG CO-OCCURRENCES
+================================================================================
+
+Analyzed all 60 present tags
+Top 5 co-occurring tags identified for each tag
+
+Sample of most connected tags:
+  1. Slow Burn ‎ → Angst ‎ (36 co-occurrences)
+  2. Harry Potter ‎ → Slow Burn ‎ (30 co-occurrences)
+  3. Angst ‎ → Slow Burn ‎ (36 co-occurrences)
+  4. Alternate Universe ‎ → Alternate Universe - Canon Divergence ‎ (34 co-occurrences)
+  5. Fluff and Angst ‎ → Angst with a Happy Ending ‎ (43 co-occurrences)
+
+================================================================================
+ANALYSIS 4 SUMMARY: HEATMAP TAG RELATIONSHIPS
+================================================================================
+
+Total tag pairs analyzed: 1038
+Tag pairs with at least 1 co-occurrence: 1038
+
+Strongest relationship: Oral Sex ‎ ↔ Blow Jobs ‎
+  Co-occur in 44 fics (17.6% of dataset)
+
+Top 10 most frequently co-occurring tag pairs:
+  1. Oral Sex ‎ ↔ Blow Jobs ‎: 44 fics (17.6%)
+  2. Fluff and Angst ‎ ↔ Angst with a Happy Ending ‎: 43 fics (17.2%)
+  3. Fluff and Angst ‎ ↔ Light Angst ‎: 42 fics (16.8%)
+  4. Angst with a Happy Ending ‎ ↔ Light Angst ‎: 42 fics (16.8%)
+  5. Oral Sex ‎ ↔ Anal Sex ‎: 37 fics (14.8%)
+  6. Slow Burn ‎ ↔ Angst ‎: 36 fics (14.4%)
+  7. Alternate Universe ‎ ↔ Alternate Universe - Canon Divergence ‎: 34 fics (13.6%)
+  8. Angst ‎ ↔ Love ‎: 33 fics (13.2%)
+  9. Fluff and Angst ‎ ↔ Fluff and Smut ‎: 33 fics (13.2%)
+  10. Slow Burn ‎ ↔ Fluff and Angst ‎: 32 fics (12.8%)
+
+================================================================================
+ARC PLOT SUMMARY: TAG RELATIONSHIP NETWORK
+================================================================================
+
+Analyzed top 40 most frequent tags
+Minimum tag frequency threshold: 10 appearances
+Minimum co-occurrence threshold: 3
+Total unique tag pairs identified: 97
+
+Strongest connection: Oral Sex ‎ ↔ Blow Jobs ‎
+  Co-occur in 44 fics
+
+Top 20 strongest connections:
+  1. Oral Sex ‎ ↔ Blow Jobs ‎: 44 fics
+  2. Fluff and Angst ‎ ↔ Angst with a Happy Ending ‎: 43 fics
+  3. Fluff and Angst ‎ ↔ Light Angst ‎: 42 fics
+  4. Angst with a Happy Ending ‎ ↔ Light Angst ‎: 42 fics
+  5. Oral Sex ‎ ↔ Anal Sex ‎: 37 fics
+  6. Slow Burn ‎ ↔ Angst ‎: 36 fics
+  7. Alternate Universe ‎ ↔ Alternate Universe - Canon Divergence ‎: 34 fics
+  8. Angst ‎ ↔ Love ‎: 33 fics
+  9. Fluff and Angst ‎ ↔ Fluff and Smut ‎: 33 fics
+  10. Slow Burn ‎ ↔ Fluff and Angst ‎: 32 fics
+  11. Angst ‎ ↔ Fluff ‎: 32 fics
+  12. Blow Jobs ‎ ↔ Anal Sex ‎: 32 fics
+  13. Slow Burn ‎ ↔ Harry Potter ‎: 30 fics
+  14. Love ‎ ↔ Slow Burn ‎: 30 fics
+  15. Pining ‎ ↔ Angst ‎: 30 fics
+  16. Pining ‎ ↔ Slow Burn ‎: 30 fics
+  17. Oral Sex ‎ ↔ Vaginal Sex ‎: 28 fics
+  18. Angst with a Happy Ending ‎ ↔ Slow Burn ‎: 27 fics
+  19. Smut ‎ ↔ Fluff and Smut ‎: 27 fics
+  20. Love ‎ ↔ Friendship ‎: 27 fics
+
+Most connected 'hub' tags (versatile tags that pair with many others):
+  1. Slow Burn ‎: 21 connections
+  2. Angst ‎: 16 connections
+  3. Pining ‎: 10 connections
+  4. Fluff and Angst ‎: 8 connections
+  5. Angst with a Happy Ending ‎: 7 connections
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+Strongest tag association overall: Oral Sex ‎ ↔ Blow Jobs ‎
+  Appears together in 44 fics (17.6% of dataset)
+
+============================================================
+✓ ANALYSIS COMPLETE!
+============================================================
+
+Analysis finished: 2025-12-07 21:43:08
+
+All visualizations saved as PNG files:
+  - bar_top_tags.png
+  - network_separated_[category].png (for each primary category)
+  - heatmap_cooccurrence_complete.png
+  - arcplot_tags_optimized.png
+
+All printed output saved to: tag_analysis_output_20251207_214256.txt

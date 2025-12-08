@@ -1,0 +1,94 @@
+============================================================
+FANFICTION TAG ANALYSIS
+============================================================
+
+============================================================
+ANALYSIS 1: OVERALL TAG FREQUENCY
+============================================================
+<Figure size 1400x800 with 0 Axes>
+Text(0.5, 0, 'Number of Fics')
+Text(0, 0.5, 'Tags')
+
+============================================================
+ANALYSIS 2: PRIMARY TAG CO-OCCURRENCES
+============================================================
+
+============================================================
+ANALYSIS 3: REMAINING TAG CO-OCCURRENCES
+============================================================
+
+============================================================
+ANALYSIS 4: HEATMAP CO-OCCURRENCE MATRIX
+============================================================
+Text(0.5, -0.9910532407407571, 'Tags')
+Text(-10.740649801587299, 0.5, 'Tags')
+(array([0. , 0.2, 0.4, 0.6, 0.8, 1. ]), [Text(0.0, 0, '0.0'), Text(0.2, 0, '0.2'), Text(0.4, 0, '0.4'), Text(0.6000000000000001, 0, '0.6'), Text(0.8, 0, '0.8'), Text(1.0, 0, '1.0')])
+(array([0. , 0.2, 0.4, 0.6, 0.8, 1. ]), [Text(0, 0.0, '0.0'), Text(0, 0.2, '0.2'), Text(0, 0.4, '0.4'), Text(0, 0.6000000000000001, '0.6'), Text(0, 0.8, '0.8'), Text(0, 1.0, '1.0')])
+Heatmap complete!
+
+Generating arc plot for top 40 most frequent tags...
+(-1.5, 1.5)
+(-1.5, 1.5)
+(np.float64(-1.5), np.float64(1.5), np.float64(-1.5), np.float64(1.5))
+Text(0.5, 1.0, 'Tag Relationship Arc Plot (Top 40 Most Frequent Tags)\nLine darkness/width = co-occurrence strength (min 3 co-occurrences)')
+
+Top 20 tag pairs with highest co-occurrence:
+
+================================================================================
+COMPREHENSIVE ANALYSIS SUMMARY
+================================================================================
+
+================================================================================
+DATASET OVERVIEW
+================================================================================
+
+================================================================================
+ANALYSIS 1 SUMMARY: OVERALL TAG FREQUENCY
+================================================================================
+Rank   Tag                                                      Fics        %       Total AO3 Uses
+-----------------------------------------------------------------------------------------------
+
+================================================================================
+ANALYSIS 2 SUMMARY: PRIMARY TAG CO-OCCURRENCES
+================================================================================
+
+================================================================================
+ANALYSIS 3 SUMMARY: REMAINING TAG CO-OCCURRENCES
+================================================================================
+Top 5 co-occurring tags identified for each tag
+
+Sample of most connected tags:
+
+================================================================================
+ANALYSIS 4 SUMMARY: HEATMAP TAG RELATIONSHIPS
+================================================================================
+
+Total tag pairs analyzed: 0
+Tag pairs with at least 1 co-occurrence: 0
+
+================================================================================
+ARC PLOT SUMMARY: TAG RELATIONSHIP NETWORK
+================================================================================
+
+Analyzed top 40 most frequent tags
+Minimum tag frequency threshold: 10 appearances
+Minimum co-occurrence threshold: 3
+Total unique tag pairs identified: 0
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+============================================================
+✓ ANALYSIS COMPLETE!
+============================================================
+
+Analysis finished: 2025-12-07 21:39:03
+
+All visualizations saved as PNG files:
+  - bar_top_tags.png
+  - network_separated_[category].png (for each primary category)
+  - heatmap_cooccurrence_complete.png
+  - arcplot_tags_optimized.png
+
+All printed output saved to: tag_analysis_output_2.txt
